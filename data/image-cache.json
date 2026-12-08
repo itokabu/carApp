@@ -4376,7 +4376,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-08T10:04:38.673Z"
+  "fetchedAt": "2026-12-08T14:09:00.574Z"
  },
  "スズキ|アルトバン|{}": {
   "wiki": "スズキ・アルト",
@@ -4425,6 +4425,131 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-08T10:04:38.673Z"
+  "fetchedAt": "2026-12-08T14:09:00.574Z"
+ },
+ "スズキ|e SKY|{}": {
+  "wiki": "スズキ・e SKY",
+  "gens": [
+   {
+    "label": "KBAAS型",
+    "period": "2026年11月16日 - (発表:2026年10月6日)",
+    "front": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Suzuki_e_SKY_X_%28ZAA-KBAAS%29_front.jpg/960px-Suzuki_e_SKY_X_%28ZAA-KBAAS%29_front.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Suzuki_e_SKY_X_(ZAA-KBAAS)_front.jpg",
+     "artist": "Tokumeigakarinoaoshima",
+     "license": "CC0"
+    },
+    "rear": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Suzuki_e_SKY_X_%28ZAA-KBAAS%29_rear.jpg/960px-Suzuki_e_SKY_X_%28ZAA-KBAAS%29_rear.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Suzuki_e_SKY_X_(ZAA-KBAAS)_rear.jpg",
+     "artist": "Tokumeigakarinoaoshima",
+     "license": "CC0"
+    }
+   }
+  ],
+  "fetchedAt": "2026-12-08T14:09:00.574Z"
+ },
+ "ホンダ|インサイト|{}": {
+  "wiki": "ホンダ・インサイト",
+  "gens": [
+   {
+    "label": "4代目 RM7型(2026年 - )",
+    "period": "2026年4月 -",
+    "front": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Honda_INSIGHT_%28ZAA-RM7%29_front.jpg/960px-Honda_INSIGHT_%28ZAA-RM7%29_front.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Honda_INSIGHT_(ZAA-RM7)_front.jpg",
+     "artist": "Tokumeigakarinoaoshima",
+     "license": "CC0"
+    },
+    "rear": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Honda_INSIGHT_%28ZAA-RM7%29_rear_%28cropped%29.jpg/960px-Honda_INSIGHT_%28ZAA-RM7%29_rear_%28cropped%29.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Honda_INSIGHT_(ZAA-RM7)_rear_(cropped).jpg",
+     "artist": "Tokumeigakarinoaoshima",
+     "license": "CC0"
+    }
+   },
+   {
+    "label": "3代目 ZE4型(2018年 - 2022年)",
+    "period": "北米 : 2018年6月 - 2022年9月 日本 : 2018年12月 - 2022年12月",
+    "front": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Honda_INSIGHT_EX_%286AA-ZE4%29_front.jpg/960px-Honda_INSIGHT_EX_%286AA-ZE4%29_front.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Honda_INSIGHT_EX_(6AA-ZE4)_front.jpg",
+     "artist": "Tokumeigakarinoaoshima",
+     "license": "CC BY-SA 4.0"
+    },
+    "rear": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Honda_INSIGHT_EX_%286AA-ZE4%29_rear.jpg/960px-Honda_INSIGHT_EX_%286AA-ZE4%29_rear.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Honda_INSIGHT_EX_(6AA-ZE4)_rear.jpg",
+     "artist": "Tokumeigakarinoaoshima",
+     "license": "CC BY-SA 4.0"
+    }
+   },
+   {
+    "label": "2代目 ZE2/3型(2009年 - 2014年)",
+    "period": "2009年2月 - 2014年3月",
+    "front": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/2ndInsight.jpg/960px-2ndInsight.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:2ndInsight.jpg",
+     "artist": "Ypy31",
+     "license": "Public domain"
+    },
+    "rear": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/2ndInsightrear.jpg/960px-2ndInsightrear.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:2ndInsightrear.jpg",
+     "artist": "Ypy31",
+     "license": "Public domain"
+    }
+   }
+  ],
+  "fetchedAt": "2026-12-08T14:09:00.574Z"
+ },
+ "レクサス|RX350H|{}": {
+  "wiki": "レクサス・RX",
+  "gens": [
+   {
+    "label": "5代目 ALA10/ALH10型(2022年 - )",
+    "period": "2022年11月18日 -",
+    "front": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Lexus_RX_450h%2B_%22version_L%22_%286LA-AALH16-AWXGB%28L%29%29_front.jpg/960px-Lexus_RX_450h%2B_%22version_L%22_%286LA-AALH16-AWXGB%28L%29%29_front.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Lexus_RX_450h%2B_%22version_L%22_(6LA-AALH16-AWXGB(L))_front.jpg",
+     "artist": "Tokumeigakarinoaoshima",
+     "license": "CC BY-SA 4.0"
+    },
+    "rear": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Lexus_RX_450h%2B%22version_L%22_%286LA-AALH16-AWXGB%28L%29%29_rear.jpg/960px-Lexus_RX_450h%2B%22version_L%22_%286LA-AALH16-AWXGB%28L%29%29_rear.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Lexus_RX_450h%2B%22version_L%22_(6LA-AALH16-AWXGB(L))_rear.jpg",
+     "artist": "Tokumeigakarinoaoshima",
+     "license": "CC BY-SA 4.0"
+    }
+   },
+   {
+    "label": "4代目 AL20型(2015年 - 2022年)",
+    "period": "2015年10月22日 - 2022年11月17日",
+    "front": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/LEXUS_RX450h_2016_JAPAN_FRONT.JPG/960px-LEXUS_RX450h_2016_JAPAN_FRONT.JPG?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:LEXUS_RX450h_2016_JAPAN_FRONT.JPG",
+     "artist": "Kirakiraouji",
+     "license": "CC BY-SA 4.0"
+    },
+    "rear": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/LEXUS_RX450h_2016_JAPAN_REAR.JPG/960px-LEXUS_RX450h_2016_JAPAN_REAR.JPG?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:LEXUS_RX450h_2016_JAPAN_REAR.JPG",
+     "artist": "Kirakiraouji",
+     "license": "CC BY-SA 4.0"
+    }
+   },
+   {
+    "label": "3代目 AL10型(2009年-2015年)",
+    "period": "2009年1月19日 - 2015年10月",
+    "front": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/2010_Lexus_RX350_--_NHTSA.jpg/960px-2010_Lexus_RX350_--_NHTSA.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:2010_Lexus_RX350_--_NHTSA.jpg",
+     "artist": "U.S. National Highway Traffic Safety Administration",
+     "license": "Public domain"
+    },
+    "rear": null
+   }
+  ],
+  "fetchedAt": "2026-12-08T14:09:00.574Z"
  }
 }

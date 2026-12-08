@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-11-20T11:14:39.799Z",
+ "updatedAt": "2026-12-08T14:09:00.578Z",
  "period": {
-  "registered": "2026-10",
-  "kei": "2026-10"
+  "registered": "2026-11",
+  "kei": "2026-11"
  },
- "newSince": "2024-11",
+ "newSince": "2024-12",
  "sources": [
   {
    "name": "一般社団法人 日本自動車販売協会連合会（自販連）",
@@ -24,8 +24,8 @@
    "rank": 1,
    "name": "N-BOX",
    "maker": "ホンダ",
-   "units": 342365,
-   "latestMonth": 14832,
+   "units": 372023,
+   "latestMonth": 13460,
    "kind": "軽自動車",
    "id": "ホンダ|N-BOX",
    "aliases": [
@@ -78,8 +78,8 @@
    "rank": 2,
    "name": "スペーシア",
    "maker": "スズキ",
-   "units": 287947,
-   "latestMonth": 13933,
+   "units": 314494,
+   "latestMonth": 13294,
    "kind": "軽自動車",
    "id": "スズキ|スペーシア",
    "aliases": [
@@ -128,8 +128,8 @@
    "rank": 3,
    "name": "ヤリス",
    "maker": "トヨタ",
-   "units": 265754,
-   "latestMonth": 15157,
+   "units": 294412,
+   "latestMonth": 14102,
    "kind": "登録車",
    "id": "トヨタ|ヤリス",
    "aliases": [
@@ -187,8 +187,8 @@
    "rank": 4,
    "name": "カローラ",
    "maker": "トヨタ",
-   "units": 223597,
-   "latestMonth": 10551,
+   "units": 244288,
+   "latestMonth": 9694,
    "kind": "登録車",
    "id": "トヨタ|カローラ",
    "aliases": [
@@ -246,8 +246,8 @@
    "rank": 5,
    "name": "タント",
    "maker": "ダイハツ",
-   "units": 209647,
-   "latestMonth": 12361,
+   "units": 230508,
+   "latestMonth": 11341,
    "kind": "軽自動車",
    "id": "ダイハツ|タント",
    "aliases": [
@@ -295,8 +295,8 @@
    "rank": 6,
    "name": "ムーヴ",
    "maker": "ダイハツ",
-   "units": 204009,
-   "latestMonth": 11713,
+   "units": 226507,
+   "latestMonth": 11547,
    "kind": "軽自動車",
    "id": "ダイハツ|ムーヴ",
    "aliases": [
@@ -349,8 +349,8 @@
    "rank": 7,
    "name": "シエンタ",
    "maker": "トヨタ",
-   "units": 191406,
-   "latestMonth": 10730,
+   "units": 210065,
+   "latestMonth": 8956,
    "kind": "登録車",
    "id": "トヨタ|シエンタ",
    "aliases": [
@@ -392,8 +392,8 @@
    "rank": 8,
    "name": "ライズ",
    "maker": "トヨタ",
-   "units": 171176,
-   "latestMonth": 1090,
+   "units": 183019,
+   "latestMonth": 1839,
    "kind": "登録車",
    "id": "トヨタ|ライズ",
    "aliases": [
@@ -424,8 +424,8 @@
    "rank": 9,
    "name": "ルーミー",
    "maker": "トヨタ",
-   "units": 163078,
-   "latestMonth": 7755,
+   "units": 180066,
+   "latestMonth": 8324,
    "kind": "登録車",
    "id": "トヨタ|ルーミー",
    "aliases": [
@@ -456,8 +456,8 @@
    "rank": 10,
    "name": "ジムニー",
    "maker": "スズキ",
-   "units": 156595,
-   "latestMonth": 10055,
+   "units": 174908,
+   "latestMonth": 9310,
    "kind": "登録車",
    "id": "スズキ|ジムニー",
    "aliases": [
@@ -505,8 +505,8 @@
    "rank": 11,
    "name": "フリード",
    "maker": "ホンダ",
-   "units": 152854,
-   "latestMonth": 8634,
+   "units": 167629,
+   "latestMonth": 7643,
    "kind": "登録車",
    "id": "ホンダ|フリード",
    "aliases": [
@@ -548,8 +548,8 @@
    "rank": 12,
    "name": "ハスラー",
    "maker": "スズキ",
-   "units": 150845,
-   "latestMonth": 7201,
+   "units": 164081,
+   "latestMonth": 6576,
    "kind": "軽自動車",
    "id": "スズキ|ハスラー",
    "aliases": [
@@ -596,8 +596,8 @@
    "rank": 13,
    "name": "アルファード",
    "maker": "トヨタ",
-   "units": 146229,
-   "latestMonth": 7224,
+   "units": 159317,
+   "latestMonth": 5850,
    "kind": "登録車",
    "id": "トヨタ|アルファード",
    "aliases": [
@@ -655,8 +655,8 @@
    "rank": 14,
    "name": "アトレー/ハイゼットカーゴ",
    "maker": "ダイハツ",
-   "units": 141138,
-   "latestMonth": 7548,
+   "units": 155324,
+   "latestMonth": 7255,
    "kind": "軽自動車",
    "id": "ダイハツ|アトレー/ハイゼットカーゴ",
    "aliases": [
@@ -702,10 +702,69 @@
   },
   {
    "rank": 15,
+   "name": "ヴォクシー",
+   "maker": "トヨタ",
+   "units": 153699,
+   "latestMonth": 7754,
+   "kind": "登録車",
+   "id": "トヨタ|ヴォクシー",
+   "aliases": [
+    "ヴォクシー"
+   ],
+   "wiki": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%A8%E3%82%BF%E3%83%BB%E3%83%B4%E3%82%A9%E3%82%AF%E3%82%B7%E3%83%BC",
+   "gens": [
+    {
+     "label": "4代目 R90W型(2022年 - )",
+     "period": "",
+     "front": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Toyota_Voxy_R90_Hybrid_S-Z.jpg/960px-Toyota_Voxy_R90_Hybrid_S-Z.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Toyota_Voxy_R90_Hybrid_S-Z.jpg",
+      "artist": "TTTNIS",
+      "license": "CC0"
+     },
+     "rear": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Toyota_Voxy_R90_Hybrid_S-Z_rear.jpg/960px-Toyota_Voxy_R90_Hybrid_S-Z_rear.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Toyota_Voxy_R90_Hybrid_S-Z_rear.jpg",
+      "artist": "TTTNIS",
+      "license": "CC0"
+     }
+    },
+    {
+     "label": "3代目 R80G/W型(2014年 - 2021年)",
+     "period": "2014年1月20日 - 2021年9月23日",
+     "front": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Toyota_VOXY_ZS_%28DBA-ZRR80W%29_front.jpg/960px-Toyota_VOXY_ZS_%28DBA-ZRR80W%29_front.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Toyota_VOXY_ZS_(DBA-ZRR80W)_front.jpg",
+      "artist": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0"
+     },
+     "rear": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Toyota_VOXY_ZS_%28DBA-ZRR80W%29_rear.jpg/960px-Toyota_VOXY_ZS_%28DBA-ZRR80W%29_rear.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Toyota_VOXY_ZS_(DBA-ZRR80W)_rear.jpg",
+      "artist": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0"
+     }
+    },
+    {
+     "label": "2代目 R70G/W型(2007年-2014年)",
+     "period": "2007年6月 - 2014年1月",
+     "front": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/2007-2010_Toyota_Voxy.jpg/960px-2007-2010_Toyota_Voxy.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:2007-2010_Toyota_Voxy.jpg",
+      "artist": "TTTNIS",
+      "license": "CC0"
+     },
+     "rear": null
+    }
+   ],
+   "since": "2022-01"
+  },
+  {
+   "rank": 16,
    "name": "ルークス",
    "maker": "日産",
-   "units": 139205,
-   "latestMonth": 5663,
+   "units": 152162,
+   "latestMonth": 5216,
    "kind": "軽自動車",
    "id": "日産|ルークス",
    "aliases": [
@@ -765,70 +824,11 @@
    "since": "2025-10"
   },
   {
-   "rank": 16,
-   "name": "ヴォクシー",
-   "maker": "トヨタ",
-   "units": 139070,
-   "latestMonth": 7914,
-   "kind": "登録車",
-   "id": "トヨタ|ヴォクシー",
-   "aliases": [
-    "ヴォクシー"
-   ],
-   "wiki": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%A8%E3%82%BF%E3%83%BB%E3%83%B4%E3%82%A9%E3%82%AF%E3%82%B7%E3%83%BC",
-   "gens": [
-    {
-     "label": "4代目 R90W型(2022年 - )",
-     "period": "",
-     "front": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Toyota_Voxy_R90_Hybrid_S-Z.jpg/960px-Toyota_Voxy_R90_Hybrid_S-Z.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Toyota_Voxy_R90_Hybrid_S-Z.jpg",
-      "artist": "TTTNIS",
-      "license": "CC0"
-     },
-     "rear": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Toyota_Voxy_R90_Hybrid_S-Z_rear.jpg/960px-Toyota_Voxy_R90_Hybrid_S-Z_rear.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Toyota_Voxy_R90_Hybrid_S-Z_rear.jpg",
-      "artist": "TTTNIS",
-      "license": "CC0"
-     }
-    },
-    {
-     "label": "3代目 R80G/W型(2014年 - 2021年)",
-     "period": "2014年1月20日 - 2021年9月23日",
-     "front": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Toyota_VOXY_ZS_%28DBA-ZRR80W%29_front.jpg/960px-Toyota_VOXY_ZS_%28DBA-ZRR80W%29_front.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Toyota_VOXY_ZS_(DBA-ZRR80W)_front.jpg",
-      "artist": "Tokumeigakarinoaoshima",
-      "license": "CC BY-SA 4.0"
-     },
-     "rear": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Toyota_VOXY_ZS_%28DBA-ZRR80W%29_rear.jpg/960px-Toyota_VOXY_ZS_%28DBA-ZRR80W%29_rear.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Toyota_VOXY_ZS_(DBA-ZRR80W)_rear.jpg",
-      "artist": "Tokumeigakarinoaoshima",
-      "license": "CC BY-SA 4.0"
-     }
-    },
-    {
-     "label": "2代目 R70G/W型(2007年-2014年)",
-     "period": "2007年6月 - 2014年1月",
-     "front": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/2007-2010_Toyota_Voxy.jpg/960px-2007-2010_Toyota_Voxy.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:2007-2010_Toyota_Voxy.jpg",
-      "artist": "TTTNIS",
-      "license": "CC0"
-     },
-     "rear": null
-    }
-   ],
-   "since": "2022-01"
-  },
-  {
    "rank": 17,
    "name": "エブリイ",
    "maker": "スズキ",
-   "units": 137163,
-   "latestMonth": 6706,
+   "units": 150407,
+   "latestMonth": 6534,
    "kind": "軽自動車",
    "id": "スズキ|エブリイ",
    "aliases": [
@@ -882,8 +882,8 @@
    "rank": 18,
    "name": "ノア",
    "maker": "トヨタ",
-   "units": 133435,
-   "latestMonth": 6304,
+   "units": 146341,
+   "latestMonth": 6143,
    "kind": "登録車",
    "id": "トヨタ|ノア",
    "aliases": [
@@ -939,10 +939,64 @@
   },
   {
    "rank": 19,
+   "name": "ハイゼットトラック",
+   "maker": "ダイハツ",
+   "units": 136093,
+   "latestMonth": 6166,
+   "kind": "軽自動車",
+   "id": "ダイハツ|ハイゼットトラック",
+   "aliases": [
+    "ハイゼットトラック"
+   ],
+   "wiki": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E3%83%BB%E3%83%8F%E3%82%A4%E3%82%BC%E3%83%83%E3%83%88",
+   "gens": [
+    {
+     "label": "10代目(S320V/S321V/S330V/S331V/S500P/S510P)",
+     "period": "2014年9月 – (S500/510P)",
+     "front": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Daihatsu_HIJET_TRUCK_Standard%22SA_IIIt%22_%28EBD-S500P%29.jpg/960px-Daihatsu_HIJET_TRUCK_Standard%22SA_IIIt%22_%28EBD-S500P%29.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Daihatsu_HIJET_TRUCK_Standard%22SA_IIIt%22_(EBD-S500P).jpg",
+      "artist": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0"
+     },
+     "rear": null
+    },
+    {
+     "label": "9代目(S200P/S210P/S200V/S210V/S201P/S211P)",
+     "period": "1999年 – 2007年(S200/210P系) 2007年 - 2014年(S201/211P系)",
+     "front": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/2007-2011_Daihatsu_Hijet_Truck_Extra_4WD.jpg/960px-2007-2011_Daihatsu_Hijet_Truck_Extra_4WD.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:2007-2011_Daihatsu_Hijet_Truck_Extra_4WD.jpg",
+      "artist": "TTTNIS",
+      "license": "CC0"
+     },
+     "rear": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/2007-2011_Daihatsu_Hijet_Truck_Extra_4WD_rear.jpg/960px-2007-2011_Daihatsu_Hijet_Truck_Extra_4WD_rear.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:2007-2011_Daihatsu_Hijet_Truck_Extra_4WD_rear.jpg",
+      "artist": "TTTNIS",
+      "license": "CC0"
+     }
+    },
+    {
+     "label": "8代目(S100C/S100P/S100V/S110C/S110P/S110V)",
+     "period": "1994年1月–1999年1月",
+     "front": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Daihatsu_Hijet_005.JPG/960px-Daihatsu_Hijet_005.JPG?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Daihatsu_Hijet_005.JPG",
+      "artist": "Tennen-Gas",
+      "license": "CC BY-SA 3.0"
+     },
+     "rear": null
+    }
+   ],
+   "since": "2014-09"
+  },
+  {
+   "rank": 20,
    "name": "ノート",
    "maker": "日産",
-   "units": 124483,
-   "latestMonth": 4469,
+   "units": 133208,
+   "latestMonth": 4299,
    "kind": "登録車",
    "id": "日産|ノート",
    "aliases": [
@@ -997,113 +1051,11 @@
    "since": "2020-12"
   },
   {
-   "rank": 20,
-   "name": "ハイゼットトラック",
-   "maker": "ダイハツ",
-   "units": 123366,
-   "latestMonth": 6365,
-   "kind": "軽自動車",
-   "id": "ダイハツ|ハイゼットトラック",
-   "aliases": [
-    "ハイゼットトラック"
-   ],
-   "wiki": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E3%83%BB%E3%83%8F%E3%82%A4%E3%82%BC%E3%83%83%E3%83%88",
-   "gens": [
-    {
-     "label": "10代目(S320V/S321V/S330V/S331V/S500P/S510P)",
-     "period": "2014年9月 – (S500/510P)",
-     "front": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Daihatsu_HIJET_TRUCK_Standard%22SA_IIIt%22_%28EBD-S500P%29.jpg/960px-Daihatsu_HIJET_TRUCK_Standard%22SA_IIIt%22_%28EBD-S500P%29.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Daihatsu_HIJET_TRUCK_Standard%22SA_IIIt%22_(EBD-S500P).jpg",
-      "artist": "Tokumeigakarinoaoshima",
-      "license": "CC BY-SA 4.0"
-     },
-     "rear": null
-    },
-    {
-     "label": "9代目(S200P/S210P/S200V/S210V/S201P/S211P)",
-     "period": "1999年 – 2007年(S200/210P系) 2007年 - 2014年(S201/211P系)",
-     "front": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/2007-2011_Daihatsu_Hijet_Truck_Extra_4WD.jpg/960px-2007-2011_Daihatsu_Hijet_Truck_Extra_4WD.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:2007-2011_Daihatsu_Hijet_Truck_Extra_4WD.jpg",
-      "artist": "TTTNIS",
-      "license": "CC0"
-     },
-     "rear": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/2007-2011_Daihatsu_Hijet_Truck_Extra_4WD_rear.jpg/960px-2007-2011_Daihatsu_Hijet_Truck_Extra_4WD_rear.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:2007-2011_Daihatsu_Hijet_Truck_Extra_4WD_rear.jpg",
-      "artist": "TTTNIS",
-      "license": "CC0"
-     }
-    },
-    {
-     "label": "8代目(S100C/S100P/S100V/S110C/S110P/S110V)",
-     "period": "1994年1月–1999年1月",
-     "front": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Daihatsu_Hijet_005.JPG/960px-Daihatsu_Hijet_005.JPG?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Daihatsu_Hijet_005.JPG",
-      "artist": "Tennen-Gas",
-      "license": "CC BY-SA 3.0"
-     },
-     "rear": null
-    }
-   ],
-   "since": "2014-09"
-  },
-  {
    "rank": 21,
-   "name": "アクア",
-   "maker": "トヨタ",
-   "units": 117923,
-   "latestMonth": 5651,
-   "kind": "登録車",
-   "id": "トヨタ|アクア",
-   "aliases": [
-    "アクア"
-   ],
-   "wiki": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%A8%E3%82%BF%E3%83%BB%E3%82%A2%E3%82%AF%E3%82%A2",
-   "gens": [
-    {
-     "label": "2代目 MXPK1#型(2021年 - )",
-     "period": "2021年7月19日 -",
-     "front": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/2024_Toyota_Aqua_X.jpg/960px-2024_Toyota_Aqua_X.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:2024_Toyota_Aqua_X.jpg",
-      "artist": "TTTNIS",
-      "license": "CC0"
-     },
-     "rear": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/2024_Toyota_Aqua_X_rear.jpg/960px-2024_Toyota_Aqua_X_rear.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:2024_Toyota_Aqua_X_rear.jpg",
-      "artist": "TTTNIS",
-      "license": "CC0"
-     }
-    },
-    {
-     "label": "初代 NHP10型(2011年 - 2021年)",
-     "period": "2011年12月26日 - 2021年7月18日",
-     "front": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/2017-2021_Toyota_Aqua.jpg/960px-2017-2021_Toyota_Aqua.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:2017-2021_Toyota_Aqua.jpg",
-      "artist": "TTTNIS",
-      "license": "CC0"
-     },
-     "rear": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/2017-2021_Toyota_Aqua_rear.jpg/960px-2017-2021_Toyota_Aqua_rear.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:2017-2021_Toyota_Aqua_rear.jpg",
-      "artist": "TTTNIS",
-      "license": "CC0"
-     }
-    }
-   ],
-   "since": "2021-07"
-  },
-  {
-   "rank": 22,
    "name": "ヴェゼル",
    "maker": "ホンダ",
-   "units": 117837,
-   "latestMonth": 6530,
+   "units": 128081,
+   "latestMonth": 4450,
    "kind": "登録車",
    "id": "ホンダ|ヴェゼル",
    "aliases": [
@@ -1147,11 +1099,59 @@
    "since": "2021-04"
   },
   {
+   "rank": 22,
+   "name": "アクア",
+   "maker": "トヨタ",
+   "units": 126779,
+   "latestMonth": 5250,
+   "kind": "登録車",
+   "id": "トヨタ|アクア",
+   "aliases": [
+    "アクア"
+   ],
+   "wiki": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%A8%E3%82%BF%E3%83%BB%E3%82%A2%E3%82%AF%E3%82%A2",
+   "gens": [
+    {
+     "label": "2代目 MXPK1#型(2021年 - )",
+     "period": "2021年7月19日 -",
+     "front": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/2024_Toyota_Aqua_X.jpg/960px-2024_Toyota_Aqua_X.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:2024_Toyota_Aqua_X.jpg",
+      "artist": "TTTNIS",
+      "license": "CC0"
+     },
+     "rear": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/2024_Toyota_Aqua_X_rear.jpg/960px-2024_Toyota_Aqua_X_rear.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:2024_Toyota_Aqua_X_rear.jpg",
+      "artist": "TTTNIS",
+      "license": "CC0"
+     }
+    },
+    {
+     "label": "初代 NHP10型(2011年 - 2021年)",
+     "period": "2011年12月26日 - 2021年7月18日",
+     "front": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/2017-2021_Toyota_Aqua.jpg/960px-2017-2021_Toyota_Aqua.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:2017-2021_Toyota_Aqua.jpg",
+      "artist": "TTTNIS",
+      "license": "CC0"
+     },
+     "rear": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/2017-2021_Toyota_Aqua_rear.jpg/960px-2017-2021_Toyota_Aqua_rear.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:2017-2021_Toyota_Aqua_rear.jpg",
+      "artist": "TTTNIS",
+      "license": "CC0"
+     }
+    }
+   ],
+   "since": "2021-07"
+  },
+  {
    "rank": 23,
    "name": "セレナ",
    "maker": "日産",
-   "units": 117836,
-   "latestMonth": 4197,
+   "units": 125933,
+   "latestMonth": 3511,
    "kind": "登録車",
    "id": "日産|セレナ",
    "aliases": [
@@ -1209,8 +1209,8 @@
    "rank": 24,
    "name": "ワゴンR",
    "maker": "スズキ",
-   "units": 112794,
-   "latestMonth": 4227,
+   "units": 121795,
+   "latestMonth": 3640,
    "kind": "軽自動車",
    "id": "スズキ|ワゴンR",
    "aliases": [
@@ -1268,8 +1268,8 @@
    "rank": 25,
    "name": "ステップワゴン",
    "maker": "ホンダ",
-   "units": 101703,
-   "latestMonth": 5708,
+   "units": 111702,
+   "latestMonth": 4917,
    "kind": "登録車",
    "id": "ホンダ|ステップワゴン",
    "aliases": [
@@ -1317,8 +1317,8 @@
    "rank": 26,
    "name": "デリカミニ/eK",
    "maker": "三菱",
-   "units": 99908,
-   "latestMonth": 3877,
+   "units": 109964,
+   "latestMonth": 3678,
    "kind": "軽自動車",
    "id": "三菱|デリカミニ/eK",
    "aliases": [
@@ -1365,8 +1365,8 @@
    "rank": 27,
    "name": "ランドクルーザー",
    "maker": "トヨタ",
-   "units": 98223,
-   "latestMonth": 7154,
+   "units": 107431,
+   "latestMonth": 5482,
    "kind": "登録車",
    "id": "トヨタ|ランドクルーザー",
    "aliases": [
@@ -1395,64 +1395,10 @@
   },
   {
    "rank": 28,
-   "name": "キャリイ",
-   "maker": "スズキ",
-   "units": 97754,
-   "latestMonth": 4907,
-   "kind": "軽自動車",
-   "id": "スズキ|キャリイ",
-   "aliases": [
-    "キャリイ"
-   ],
-   "wiki": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%82%BA%E3%82%AD%E3%83%BB%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A4",
-   "gens": [
-    {
-     "label": "11代目 DA16T型(2013年 - )",
-     "period": "2013年9月20日-",
-     "front": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Suzuki_Carry_Truck_KC_4WD_DA16T_260424.jpg/960px-Suzuki_Carry_Truck_KC_4WD_DA16T_260424.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Suzuki_Carry_Truck_KC_4WD_DA16T_260424.jpg",
-      "artist": "DR17 Sagittarius Runaway",
-      "license": "CC BY-SA 4.0"
-     },
-     "rear": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Suzuki_Carry_Truck_KC_4WD_DA16T_Rear.JPG/960px-Suzuki_Carry_Truck_KC_4WD_DA16T_Rear.JPG?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Suzuki_Carry_Truck_KC_4WD_DA16T_Rear.JPG",
-      "artist": "DY5W-sport",
-      "license": "CC BY-SA 3.0"
-     }
-    },
-    {
-     "label": "10代目 DA52T/DB52T/DA62T/DA63T/DA65T型(1999年- 2013年)",
-     "period": "1999年1月9日- 2013年9月19日",
-     "front": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Suzuki_Carry_005.JPG/960px-Suzuki_Carry_005.JPG?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Suzuki_Carry_005.JPG",
-      "artist": "Tennen-Gas",
-      "license": "CC BY-SA 3.0"
-     },
-     "rear": null
-    },
-    {
-     "label": "9代目 DC51T/DD51T型(1991-1999年)",
-     "period": "1991年9月-1999年1月",
-     "front": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Suzuki_Carry_1001.JPG/960px-Suzuki_Carry_1001.JPG?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Suzuki_Carry_1001.JPG",
-      "artist": "Tennen-Gas",
-      "license": "CC BY-SA 3.0"
-     },
-     "rear": null
-    }
-   ],
-   "since": "2013-09"
-  },
-  {
-   "rank": 29,
    "name": "プリウス",
    "maker": "トヨタ",
-   "units": 97720,
-   "latestMonth": 4119,
+   "units": 106117,
+   "latestMonth": 4164,
    "kind": "登録車",
    "id": "トヨタ|プリウス",
    "aliases": [
@@ -1507,11 +1453,108 @@
    "since": "2023-01"
   },
   {
+   "rank": 29,
+   "name": "キャリイ",
+   "maker": "スズキ",
+   "units": 105685,
+   "latestMonth": 4565,
+   "kind": "軽自動車",
+   "id": "スズキ|キャリイ",
+   "aliases": [
+    "キャリイ"
+   ],
+   "wiki": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%82%BA%E3%82%AD%E3%83%BB%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A4",
+   "gens": [
+    {
+     "label": "11代目 DA16T型(2013年 - )",
+     "period": "2013年9月20日-",
+     "front": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Suzuki_Carry_Truck_KC_4WD_DA16T_260424.jpg/960px-Suzuki_Carry_Truck_KC_4WD_DA16T_260424.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Suzuki_Carry_Truck_KC_4WD_DA16T_260424.jpg",
+      "artist": "DR17 Sagittarius Runaway",
+      "license": "CC BY-SA 4.0"
+     },
+     "rear": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Suzuki_Carry_Truck_KC_4WD_DA16T_Rear.JPG/960px-Suzuki_Carry_Truck_KC_4WD_DA16T_Rear.JPG?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Suzuki_Carry_Truck_KC_4WD_DA16T_Rear.JPG",
+      "artist": "DY5W-sport",
+      "license": "CC BY-SA 3.0"
+     }
+    },
+    {
+     "label": "10代目 DA52T/DB52T/DA62T/DA63T/DA65T型(1999年- 2013年)",
+     "period": "1999年1月9日- 2013年9月19日",
+     "front": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Suzuki_Carry_005.JPG/960px-Suzuki_Carry_005.JPG?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Suzuki_Carry_005.JPG",
+      "artist": "Tennen-Gas",
+      "license": "CC BY-SA 3.0"
+     },
+     "rear": null
+    },
+    {
+     "label": "9代目 DC51T/DD51T型(1991-1999年)",
+     "period": "1991年9月-1999年1月",
+     "front": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Suzuki_Carry_1001.JPG/960px-Suzuki_Carry_1001.JPG?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Suzuki_Carry_1001.JPG",
+      "artist": "Tennen-Gas",
+      "license": "CC BY-SA 3.0"
+     },
+     "rear": null
+    }
+   ],
+   "since": "2013-09"
+  },
+  {
    "rank": 30,
+   "name": "ミライース",
+   "maker": "ダイハツ",
+   "units": 102428,
+   "latestMonth": 5182,
+   "kind": "軽自動車",
+   "id": "ダイハツ|ミラ",
+   "aliases": [
+    "ミラ"
+   ],
+   "wiki": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E3%83%BB%E3%83%9F%E3%83%A9%E3%82%A4%E3%83%BC%E3%82%B9",
+   "gens": [
+    {
+     "label": "2代目(通算9代目) LA350S/360S(2017年 - )",
+     "period": "2017年5月9日 -",
+     "front": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Daihatsu_Mira_e-S_G%22SA_III%22_%2717_%281%29.jpg/960px-Daihatsu_Mira_e-S_G%22SA_III%22_%2717_%281%29.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Daihatsu_Mira_e-S_G%22SA_III%22_%2717_(1).jpg",
+      "artist": "Oq10pass",
+      "license": "CC0"
+     },
+     "rear": null
+    },
+    {
+     "label": "初代(通算8代目)LA300S/310S(2011年 - 2017年)",
+     "period": "2011年9月20日 - 2017年5月9日",
+     "front": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Daihatsu_Mira_e-S_X_memorial_edition.jpg/960px-Daihatsu_Mira_e-S_X_memorial_edition.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Daihatsu_Mira_e-S_X_memorial_edition.jpg",
+      "artist": "DY5W-sport",
+      "license": "CC BY-SA 3.0"
+     },
+     "rear": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Daihatsu_Mira_e-S_X_memorial_edition_Rear.JPG/960px-Daihatsu_Mira_e-S_X_memorial_edition_Rear.JPG?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Daihatsu_Mira_e-S_X_memorial_edition_Rear.JPG",
+      "artist": "DY5W-sport",
+      "license": "CC BY-SA 3.0"
+     }
+    }
+   ],
+   "since": "2017-05"
+  },
+  {
+   "rank": 31,
    "name": "ソリオ",
    "maker": "スズキ",
-   "units": 93525,
-   "latestMonth": 5123,
+   "units": 102079,
+   "latestMonth": 4199,
    "kind": "登録車",
    "id": "スズキ|ソリオ",
    "aliases": [
@@ -1556,54 +1599,11 @@
    "since": "2020-12"
   },
   {
-   "rank": 31,
-   "name": "ミライース",
-   "maker": "ダイハツ",
-   "units": 92725,
-   "latestMonth": 5160,
-   "kind": "軽自動車",
-   "id": "ダイハツ|ミラ",
-   "aliases": [
-    "ミラ"
-   ],
-   "wiki": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E3%83%BB%E3%83%9F%E3%83%A9%E3%82%A4%E3%83%BC%E3%82%B9",
-   "gens": [
-    {
-     "label": "2代目(通算9代目) LA350S/360S(2017年 - )",
-     "period": "2017年5月9日 -",
-     "front": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Daihatsu_Mira_e-S_G%22SA_III%22_%2717_%281%29.jpg/960px-Daihatsu_Mira_e-S_G%22SA_III%22_%2717_%281%29.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Daihatsu_Mira_e-S_G%22SA_III%22_%2717_(1).jpg",
-      "artist": "Oq10pass",
-      "license": "CC0"
-     },
-     "rear": null
-    },
-    {
-     "label": "初代(通算8代目)LA300S/310S(2011年 - 2017年)",
-     "period": "2011年9月20日 - 2017年5月9日",
-     "front": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Daihatsu_Mira_e-S_X_memorial_edition.jpg/960px-Daihatsu_Mira_e-S_X_memorial_edition.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Daihatsu_Mira_e-S_X_memorial_edition.jpg",
-      "artist": "DY5W-sport",
-      "license": "CC BY-SA 3.0"
-     },
-     "rear": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Daihatsu_Mira_e-S_X_memorial_edition_Rear.JPG/960px-Daihatsu_Mira_e-S_X_memorial_edition_Rear.JPG?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Daihatsu_Mira_e-S_X_memorial_edition_Rear.JPG",
-      "artist": "DY5W-sport",
-      "license": "CC BY-SA 3.0"
-     }
-    }
-   ],
-   "since": "2017-05"
-  },
-  {
    "rank": 32,
    "name": "アルト",
    "maker": "スズキ",
-   "units": 91417,
-   "latestMonth": 3700,
+   "units": 98722,
+   "latestMonth": 3334,
    "kind": "軽自動車",
    "id": "スズキ|アルト",
    "aliases": [
@@ -1662,8 +1662,8 @@
    "rank": 33,
    "name": "フィット",
    "maker": "ホンダ",
-   "units": 83696,
-   "latestMonth": 3736,
+   "units": 90238,
+   "latestMonth": 3299,
    "kind": "登録車",
    "id": "ホンダ|フィット",
    "aliases": [
@@ -1719,10 +1719,64 @@
   },
   {
    "rank": 34,
+   "name": "クラウン",
+   "maker": "トヨタ",
+   "units": 88747,
+   "latestMonth": 2304,
+   "kind": "登録車",
+   "id": "トヨタ|クラウン",
+   "aliases": [
+    "クラウン"
+   ],
+   "wiki": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%A8%E3%82%BF%E3%83%BB%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%B3",
+   "gens": [
+    {
+     "label": "16代目 S3#型(2022年 - )",
+     "period": "{{dl2|クロスオーバー|2022年9月1日 - (発表:2022年7月15日)|スポーツ|2023年11月 - (発表:2023年10月6日)|セダン|2023年11月13日- (発表:2023年11月2日)|エステート|2025年3月13日-}}",
+     "front": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Toyota_Crown_Crossover_RS.jpg/960px-Toyota_Crown_Crossover_RS.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Toyota_Crown_Crossover_RS.jpg",
+      "artist": "TTTNIS",
+      "license": "CC0"
+     },
+     "rear": null
+    },
+    {
+     "label": "15代目 S22#型(2018年 - 2022年)",
+     "period": "2018年6月26日 - 2022年7月14日",
+     "front": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/2018_Toyota_Crown_2.0_RS.jpg/960px-2018_Toyota_Crown_2.0_RS.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:2018_Toyota_Crown_2.0_RS.jpg",
+      "artist": "TTTNIS",
+      "license": "CC0"
+     },
+     "rear": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/2018_Toyota_Crown_Hybrid_rear.jpg/960px-2018_Toyota_Crown_Hybrid_rear.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:2018_Toyota_Crown_Hybrid_rear.jpg",
+      "artist": "TTTNIS",
+      "license": "CC0"
+     }
+    },
+    {
+     "label": "14代目 S21#型(2012年 - 2018年)",
+     "period": "{{Ublist| 日本:2012年12月 - 2018年6月 | 中国:2015年3月 - }}",
+     "front": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/2012_Toyota_Crown-Royal_01.jpg/960px-2012_Toyota_Crown-Royal_01.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:2012_Toyota_Crown-Royal_01.jpg",
+      "artist": "Mytho88",
+      "license": "CC BY-SA 3.0"
+     },
+     "rear": null
+    }
+   ],
+   "since": "2022-09"
+  },
+  {
+   "rank": 35,
    "name": "ハリアー",
    "maker": "トヨタ",
-   "units": 81934,
-   "latestMonth": 2618,
+   "units": 87859,
+   "latestMonth": 2368,
    "kind": "登録車",
    "id": "トヨタ|ハリアー",
    "aliases": [
@@ -1782,65 +1836,11 @@
    "since": "2020-06"
   },
   {
-   "rank": 35,
-   "name": "クラウン",
-   "maker": "トヨタ",
-   "units": 81846,
-   "latestMonth": 2736,
-   "kind": "登録車",
-   "id": "トヨタ|クラウン",
-   "aliases": [
-    "クラウン"
-   ],
-   "wiki": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%A8%E3%82%BF%E3%83%BB%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%B3",
-   "gens": [
-    {
-     "label": "16代目 S3#型(2022年 - )",
-     "period": "{{dl2|クロスオーバー|2022年9月1日 - (発表:2022年7月15日)|スポーツ|2023年11月 - (発表:2023年10月6日)|セダン|2023年11月13日- (発表:2023年11月2日)|エステート|2025年3月13日-}}",
-     "front": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Toyota_Crown_Crossover_RS.jpg/960px-Toyota_Crown_Crossover_RS.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Toyota_Crown_Crossover_RS.jpg",
-      "artist": "TTTNIS",
-      "license": "CC0"
-     },
-     "rear": null
-    },
-    {
-     "label": "15代目 S22#型(2018年 - 2022年)",
-     "period": "2018年6月26日 - 2022年7月14日",
-     "front": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/2018_Toyota_Crown_2.0_RS.jpg/960px-2018_Toyota_Crown_2.0_RS.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:2018_Toyota_Crown_2.0_RS.jpg",
-      "artist": "TTTNIS",
-      "license": "CC0"
-     },
-     "rear": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/2018_Toyota_Crown_Hybrid_rear.jpg/960px-2018_Toyota_Crown_Hybrid_rear.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:2018_Toyota_Crown_Hybrid_rear.jpg",
-      "artist": "TTTNIS",
-      "license": "CC0"
-     }
-    },
-    {
-     "label": "14代目 S21#型(2012年 - 2018年)",
-     "period": "{{Ublist| 日本:2012年12月 - 2018年6月 | 中国:2015年3月 - }}",
-     "front": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/2012_Toyota_Crown-Royal_01.jpg/960px-2012_Toyota_Crown-Royal_01.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:2012_Toyota_Crown-Royal_01.jpg",
-      "artist": "Mytho88",
-      "license": "CC BY-SA 3.0"
-     },
-     "rear": null
-    }
-   ],
-   "since": "2022-09"
-  },
-  {
    "rank": 36,
    "name": "タフト",
    "maker": "ダイハツ",
-   "units": 79341,
-   "latestMonth": 4322,
+   "units": 86638,
+   "latestMonth": 4051,
    "kind": "軽自動車",
    "id": "ダイハツ|タフト",
    "aliases": [
@@ -1877,8 +1877,8 @@
    "rank": 37,
    "name": "RAV4",
    "maker": "トヨタ",
-   "units": 76224,
-   "latestMonth": 5296,
+   "units": 84479,
+   "latestMonth": 4285,
    "kind": "登録車",
    "id": "トヨタ|RAV4",
    "aliases": [
@@ -1936,8 +1936,8 @@
    "rank": 38,
    "name": "デイズ",
    "maker": "日産",
-   "units": 70961,
-   "latestMonth": 2370,
+   "units": 76335,
+   "latestMonth": 2485,
    "kind": "軽自動車",
    "id": "日産|デイズ",
    "aliases": [
@@ -1984,8 +1984,8 @@
    "rank": 39,
    "name": "ヴェルファイア",
    "maker": "トヨタ",
-   "units": 56556,
-   "latestMonth": 3124,
+   "units": 62194,
+   "latestMonth": 2640,
    "kind": "登録車",
    "id": "トヨタ|ヴェルファイア",
    "aliases": [
@@ -2043,8 +2043,8 @@
    "rank": 40,
    "name": "フォレスター",
    "maker": "スバル",
-   "units": 53755,
-   "latestMonth": 5315,
+   "units": 60298,
+   "latestMonth": 4424,
    "kind": "登録車",
    "id": "SUBARU|フォレスター",
    "aliases": [
@@ -2107,8 +2107,8 @@
    "rank": 41,
    "name": "CX-5",
    "maker": "マツダ",
-   "units": 52258,
-   "latestMonth": 2959,
+   "units": 56519,
+   "latestMonth": 2713,
    "kind": "登録車",
    "id": "マツダ|CX-5",
    "aliases": [
@@ -2161,8 +2161,8 @@
    "rank": 42,
    "name": "クリッパー",
    "maker": "日産",
-   "units": 51876,
-   "latestMonth": 1915,
+   "units": 56023,
+   "latestMonth": 2085,
    "kind": "軽自動車",
    "id": "日産|クリッパー",
    "aliases": [
@@ -2220,8 +2220,8 @@
    "rank": 43,
    "name": "デリカD:5",
    "maker": "三菱",
-   "units": 50828,
-   "latestMonth": 2297,
+   "units": 54179,
+   "latestMonth": 2258,
    "kind": "登録車",
    "id": "三菱|デリカD5",
    "aliases": [
@@ -2247,8 +2247,8 @@
    "rank": 44,
    "name": "インプレッサ",
    "maker": "スバル",
-   "units": 49660,
-   "latestMonth": 2223,
+   "units": 53602,
+   "latestMonth": 1592,
    "kind": "登録車",
    "id": "SUBARU|インプレッサ",
    "aliases": [
@@ -2306,8 +2306,8 @@
    "rank": 45,
    "name": "N-VAN",
    "maker": "ホンダ",
-   "units": 47126,
-   "latestMonth": 2085,
+   "units": 51721,
+   "latestMonth": 2064,
    "kind": "軽自動車",
    "id": "ホンダ|N-VAN",
    "aliases": [
@@ -2338,8 +2338,8 @@
    "rank": 46,
    "name": "N-WGN",
    "maker": "ホンダ",
-   "units": 42121,
-   "latestMonth": 1411,
+   "units": 45309,
+   "latestMonth": 1529,
    "kind": "軽自動車",
    "id": "ホンダ|N-WGN",
    "aliases": [
@@ -2381,8 +2381,8 @@
    "rank": 47,
    "name": "MAZDA2",
    "maker": "マツダ",
-   "units": 40875,
-   "latestMonth": 1304,
+   "units": 43861,
+   "latestMonth": 1290,
    "kind": "登録車",
    "id": "マツダ|MAZDA2",
    "aliases": [
@@ -2445,8 +2445,8 @@
    "rank": 48,
    "name": "スイフト",
    "maker": "スズキ",
-   "units": 38764,
-   "latestMonth": 1369,
+   "units": 42323,
+   "latestMonth": 1400,
    "kind": "登録車",
    "id": "スズキ|スイフト",
    "aliases": [
@@ -2507,10 +2507,42 @@
   },
   {
    "rank": 49,
+   "name": "クロスビー",
+   "maker": "スズキ",
+   "units": 38021,
+   "latestMonth": 2105,
+   "kind": "登録車",
+   "id": "スズキ|クロスビー",
+   "aliases": [
+    "クロスビー"
+   ],
+   "wiki": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%82%BA%E3%82%AD%E3%83%BB%E3%82%AF%E3%83%AD%E3%82%B9%E3%83%93%E3%83%BC",
+   "gens": [
+    {
+     "label": "MN71S/MND1S型",
+     "period": "2017年12月25日 -",
+     "front": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/2017-2022_Suzuki_Xbee.jpg/960px-2017-2022_Suzuki_Xbee.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:2017-2022_Suzuki_Xbee.jpg",
+      "artist": "TTTNIS",
+      "license": "CC0"
+     },
+     "rear": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Suzuki_XBEE_HYBRID_MZ_%28DAA-MB71S-CBZK-JC%29_rear.jpg/960px-Suzuki_XBEE_HYBRID_MZ_%28DAA-MB71S-CBZK-JC%29_rear.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Suzuki_XBEE_HYBRID_MZ_(DAA-MB71S-CBZK-JC)_rear.jpg",
+      "artist": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "since": "2017-12"
+  },
+  {
+   "rank": 50,
    "name": "WR-V",
    "maker": "ホンダ",
-   "units": 35175,
-   "latestMonth": 1037,
+   "units": 37798,
+   "latestMonth": 1176,
    "kind": "登録車",
    "id": "ホンダ|WR-V",
    "aliases": [
@@ -2565,11 +2597,11 @@
    "since": "2024-03"
   },
   {
-   "rank": 50,
+   "rank": 51,
    "name": "ZR-V",
    "maker": "ホンダ",
-   "units": 34888,
-   "latestMonth": 867,
+   "units": 36795,
+   "latestMonth": 886,
    "kind": "登録車",
    "id": "ホンダ|ZR-V",
    "aliases": [
@@ -2597,11 +2629,11 @@
    "since": "2023-04"
   },
   {
-   "rank": 51,
+   "rank": 52,
    "name": "NX",
    "maker": "レクサス",
-   "units": 33939,
-   "latestMonth": 1353,
+   "units": 36197,
+   "latestMonth": 976,
    "kind": "登録車",
    "id": "レクサス|NX350H",
    "aliases": [
@@ -2645,43 +2677,11 @@
    "since": "2021-11"
   },
   {
-   "rank": 52,
-   "name": "クロスビー",
-   "maker": "スズキ",
-   "units": 33581,
-   "latestMonth": 2649,
-   "kind": "登録車",
-   "id": "スズキ|クロスビー",
-   "aliases": [
-    "クロスビー"
-   ],
-   "wiki": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%82%BA%E3%82%AD%E3%83%BB%E3%82%AF%E3%83%AD%E3%82%B9%E3%83%93%E3%83%BC",
-   "gens": [
-    {
-     "label": "MN71S/MND1S型",
-     "period": "2017年12月25日 -",
-     "front": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/2017-2022_Suzuki_Xbee.jpg/960px-2017-2022_Suzuki_Xbee.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:2017-2022_Suzuki_Xbee.jpg",
-      "artist": "TTTNIS",
-      "license": "CC0"
-     },
-     "rear": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Suzuki_XBEE_HYBRID_MZ_%28DAA-MB71S-CBZK-JC%29_rear.jpg/960px-Suzuki_XBEE_HYBRID_MZ_%28DAA-MB71S-CBZK-JC%29_rear.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Suzuki_XBEE_HYBRID_MZ_(DAA-MB71S-CBZK-JC)_rear.jpg",
-      "artist": "Tokumeigakarinoaoshima",
-      "license": "CC BY-SA 4.0"
-     }
-    }
-   ],
-   "since": "2017-12"
-  },
-  {
    "rank": 53,
    "name": "LBX",
    "maker": "レクサス",
-   "units": 32626,
-   "latestMonth": 1929,
+   "units": 35999,
+   "latestMonth": 1441,
    "kind": "登録車",
    "id": "レクサス|LBX",
    "aliases": [
@@ -2705,10 +2705,53 @@
   },
   {
    "rank": 54,
+   "name": "N-ONE",
+   "maker": "ホンダ",
+   "units": 35537,
+   "latestMonth": 1240,
+   "kind": "軽自動車",
+   "id": "ホンダ|N-ONE",
+   "aliases": [
+    "N-ONE"
+   ],
+   "wiki": "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%B3%E3%83%80%E3%83%BBN-ONE",
+   "gens": [
+    {
+     "label": "2代目 JG3/4型(2020年 - )",
+     "period": "2020年11月20日 - (発表:2020年11月19日)",
+     "front": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Honda_N-ONE_Original_2WD_%286BA-JG3%29_front.jpg/960px-Honda_N-ONE_Original_2WD_%286BA-JG3%29_front.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Honda_N-ONE_Original_2WD_(6BA-JG3)_front.jpg",
+      "artist": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0"
+     },
+     "rear": null
+    },
+    {
+     "label": "初代 JG1/2型(2012年 - 2020年)",
+     "period": "2012年11月2日 -2020年4月 (発表:2012年11月1日)",
+     "front": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Honda_N-One_G-L_Package%2C_front_left.jpg/960px-Honda_N-One_G-L_Package%2C_front_left.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Honda_N-One_G-L_Package,_front_left.jpg",
+      "artist": "DY5W-sport",
+      "license": "CC BY-SA 3.0"
+     },
+     "rear": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Honda_N-One_G-L_Package%2C_rear_left.jpg/960px-Honda_N-One_G-L_Package%2C_rear_left.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Honda_N-One_G-L_Package,_rear_left.jpg",
+      "artist": "DY5W-sport",
+      "license": "CC BY-SA 3.0"
+     }
+    }
+   ],
+   "since": "2020-11"
+  },
+  {
+   "rank": 55,
    "name": "エクストレイル",
    "maker": "日産",
-   "units": 32369,
-   "latestMonth": 805,
+   "units": 34870,
+   "latestMonth": 1290,
    "kind": "登録車",
    "id": "日産|エクストレイル",
    "aliases": [
@@ -2763,54 +2806,11 @@
    "since": "2022-07"
   },
   {
-   "rank": 55,
-   "name": "N-ONE",
-   "maker": "ホンダ",
-   "units": 32203,
-   "latestMonth": 1435,
-   "kind": "軽自動車",
-   "id": "ホンダ|N-ONE",
-   "aliases": [
-    "N-ONE"
-   ],
-   "wiki": "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%B3%E3%83%80%E3%83%BBN-ONE",
-   "gens": [
-    {
-     "label": "2代目 JG3/4型(2020年 - )",
-     "period": "2020年11月20日 - (発表:2020年11月19日)",
-     "front": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Honda_N-ONE_Original_2WD_%286BA-JG3%29_front.jpg/960px-Honda_N-ONE_Original_2WD_%286BA-JG3%29_front.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Honda_N-ONE_Original_2WD_(6BA-JG3)_front.jpg",
-      "artist": "Tokumeigakarinoaoshima",
-      "license": "CC BY-SA 4.0"
-     },
-     "rear": null
-    },
-    {
-     "label": "初代 JG1/2型(2012年 - 2020年)",
-     "period": "2012年11月2日 -2020年4月 (発表:2012年11月1日)",
-     "front": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Honda_N-One_G-L_Package%2C_front_left.jpg/960px-Honda_N-One_G-L_Package%2C_front_left.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Honda_N-One_G-L_Package,_front_left.jpg",
-      "artist": "DY5W-sport",
-      "license": "CC BY-SA 3.0"
-     },
-     "rear": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Honda_N-One_G-L_Package%2C_rear_left.jpg/960px-Honda_N-One_G-L_Package%2C_rear_left.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Honda_N-One_G-L_Package,_rear_left.jpg",
-      "artist": "DY5W-sport",
-      "license": "CC BY-SA 3.0"
-     }
-    }
-   ],
-   "since": "2020-11"
-  },
-  {
    "rank": 56,
    "name": "シビック",
    "maker": "ホンダ",
-   "units": 32085,
-   "latestMonth": 909,
+   "units": 34059,
+   "latestMonth": 625,
    "kind": "登録車",
    "id": "ホンダ|シビック",
    "aliases": [
@@ -2868,7 +2868,7 @@
    "rank": 57,
    "name": "ロッキー",
    "maker": "ダイハツ",
-   "units": 29053,
+   "units": 30620,
    "latestMonth": 0,
    "kind": "登録車",
    "id": "ダイハツ|ロッキー",
@@ -2911,8 +2911,8 @@
    "rank": 58,
    "name": "フロンクス",
    "maker": "スズキ",
-   "units": 28339,
-   "latestMonth": 1025,
+   "units": 30046,
+   "latestMonth": 537,
    "kind": "登録車",
    "id": "スズキ|フロンクス",
    "aliases": [
@@ -2941,58 +2941,10 @@
   },
   {
    "rank": 59,
-   "name": "レヴォーグ",
-   "maker": "スバル",
-   "units": 27374,
-   "latestMonth": 1836,
-   "kind": "登録車",
-   "id": "SUBARU|レヴォーグ",
-   "aliases": [
-    "レヴォーグ"
-   ],
-   "wiki": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%90%E3%83%AB%E3%83%BB%E3%83%AC%E3%83%B4%E3%82%A9%E3%83%BC%E3%82%B0",
-   "gens": [
-    {
-     "label": "2代目(VN系、2020年 - )",
-     "period": "2020年11月26日 - (2020年10月15日公式発表)",
-     "front": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Subaru_LEVORG_STI_Sport_EX_%28VN5%29_front.jpg/960px-Subaru_LEVORG_STI_Sport_EX_%28VN5%29_front.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Subaru_LEVORG_STI_Sport_EX_(VN5)_front.jpg",
-      "artist": "Tokumeigakarinoaoshima",
-      "license": "CC BY-SA 4.0"
-     },
-     "rear": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Subaru_LEVORG_STI_Sport_EX_%28VN5%29_rear.jpg/960px-Subaru_LEVORG_STI_Sport_EX_%28VN5%29_rear.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Subaru_LEVORG_STI_Sport_EX_(VN5)_rear.jpg",
-      "artist": "Tokumeigakarinoaoshima",
-      "license": "CC BY-SA 4.0"
-     }
-    },
-    {
-     "label": "初代(VM系、2014年 - 2020年)",
-     "period": "2014年6月20日 - 2020年5月25日 (発表:2014年4月15日)",
-     "front": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Subaru_LEVORG_1.6GT_EyeSight_%28VM4%29_front.JPG/960px-Subaru_LEVORG_1.6GT_EyeSight_%28VM4%29_front.JPG?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Subaru_LEVORG_1.6GT_EyeSight_(VM4)_front.JPG",
-      "artist": "Tokumeigakarinoaoshima",
-      "license": "CC0"
-     },
-     "rear": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Subaru_LEVORG_1.6GT_EyeSight_%28VM4%29_rear.JPG/960px-Subaru_LEVORG_1.6GT_EyeSight_%28VM4%29_rear.JPG?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Subaru_LEVORG_1.6GT_EyeSight_(VM4)_rear.JPG",
-      "artist": "Tokumeigakarinoaoshima",
-      "license": "CC0"
-     }
-    }
-   ],
-   "since": "2020-11"
-  },
-  {
-   "rank": 60,
    "name": "bZ4X",
    "maker": "トヨタ",
-   "units": 25794,
-   "latestMonth": 3142,
+   "units": 29988,
+   "latestMonth": 2614,
    "kind": "登録車",
    "id": "トヨタ|bZ4X",
    "aliases": [
@@ -3047,60 +2999,59 @@
    "since": "2026-02"
   },
   {
-   "rank": 61,
-   "name": "フレアワゴン",
-   "maker": "マツダ",
-   "units": 23686,
-   "latestMonth": 934,
-   "kind": "軽自動車",
-   "id": "マツダ|フレアワゴン",
+   "rank": 60,
+   "name": "レヴォーグ",
+   "maker": "スバル",
+   "units": 29868,
+   "latestMonth": 1384,
+   "kind": "登録車",
+   "id": "SUBARU|レヴォーグ",
    "aliases": [
-    "フレアワゴン"
+    "レヴォーグ"
    ],
-   "wiki": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%84%E3%83%80%E3%83%BB%E3%83%95%E3%83%AC%E3%82%A2%E3%83%AF%E3%82%B4%E3%83%B3",
+   "wiki": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%90%E3%83%AB%E3%83%BB%E3%83%AC%E3%83%B4%E3%82%A9%E3%83%BC%E3%82%B0",
    "gens": [
     {
-     "label": "4代目 MM54S/94S型(2023年 - )",
-     "period": "2023年12月25日 -",
+     "label": "2代目(VN系、2020年 - )",
+     "period": "2020年11月26日 - (2020年10月15日公式発表)",
      "front": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/2024_Mazda_Flair_Wagon_Custom_Style_XT_in_Pure_White_Pearl%2C_front_right.jpg/960px-2024_Mazda_Flair_Wagon_Custom_Style_XT_in_Pure_White_Pearl%2C_front_right.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:2024_Mazda_Flair_Wagon_Custom_Style_XT_in_Pure_White_Pearl,_front_right.jpg",
-      "artist": "Mr.choppers",
-      "license": "CC BY-SA 4.0"
-     },
-     "rear": null
-    },
-    {
-     "label": "3代目 MM53S型(2018年 - 2023年)",
-     "period": "HYBRID XG/HYBRID XS/カスタムスタイル 2018年2月8日 - 2023年12月24日 (発表:2017年12月22日) タフスタイル 2018年12月26日 - 2023年12月24日",
-     "front": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Mazda_FLAIR_WAGON_Custom_Style_HYBRID_XS_%28DAA-MM53S%29_front.jpg/960px-Mazda_FLAIR_WAGON_Custom_Style_HYBRID_XS_%28DAA-MM53S%29_front.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Mazda_FLAIR_WAGON_Custom_Style_HYBRID_XS_(DAA-MM53S)_front.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Subaru_LEVORG_STI_Sport_EX_%28VN5%29_front.jpg/960px-Subaru_LEVORG_STI_Sport_EX_%28VN5%29_front.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Subaru_LEVORG_STI_Sport_EX_(VN5)_front.jpg",
       "artist": "Tokumeigakarinoaoshima",
       "license": "CC BY-SA 4.0"
      },
-     "rear": null
+     "rear": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Subaru_LEVORG_STI_Sport_EX_%28VN5%29_rear.jpg/960px-Subaru_LEVORG_STI_Sport_EX_%28VN5%29_rear.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Subaru_LEVORG_STI_Sport_EX_(VN5)_rear.jpg",
+      "artist": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0"
+     }
     },
     {
-     "label": "2代目 MM32S/42S型(2013年 - 2018年)",
-     "period": "2013年4月 - 2018年5月",
+     "label": "初代(VM系、2014年 - 2020年)",
+     "period": "2014年6月20日 - 2020年5月25日 (発表:2014年4月15日)",
      "front": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Mazda_FLAIR_WAGON_XS_%28DAA-MM42S%29_front.JPG/960px-Mazda_FLAIR_WAGON_XS_%28DAA-MM42S%29_front.JPG?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Mazda_FLAIR_WAGON_XS_(DAA-MM42S)_front.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Subaru_LEVORG_1.6GT_EyeSight_%28VM4%29_front.JPG/960px-Subaru_LEVORG_1.6GT_EyeSight_%28VM4%29_front.JPG?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Subaru_LEVORG_1.6GT_EyeSight_(VM4)_front.JPG",
       "artist": "Tokumeigakarinoaoshima",
       "license": "CC0"
      },
-     "rear": null
+     "rear": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Subaru_LEVORG_1.6GT_EyeSight_%28VM4%29_rear.JPG/960px-Subaru_LEVORG_1.6GT_EyeSight_%28VM4%29_rear.JPG?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Subaru_LEVORG_1.6GT_EyeSight_(VM4)_rear.JPG",
+      "artist": "Tokumeigakarinoaoshima",
+      "license": "CC0"
+     }
     }
    ],
-   "since": "2023-12"
+   "since": "2020-11"
   },
   {
-   "rank": 62,
+   "rank": 61,
    "name": "キックス",
    "maker": "日産",
-   "units": 23317,
-   "latestMonth": 3210,
+   "units": 26241,
+   "latestMonth": 2924,
    "kind": "登録車",
    "id": "日産|キックス",
    "aliases": [
@@ -3128,11 +3079,24 @@
    "since": "2026-06"
   },
   {
+   "rank": 62,
+   "name": "フレアワゴン",
+   "maker": "",
+   "units": 25719,
+   "latestMonth": 1103,
+   "kind": "軽自動車",
+   "id": "|フレアワゴン",
+   "aliases": [
+    "フレアワゴン"
+   ],
+   "since": null
+  },
+  {
    "rank": 63,
    "name": "サクラ",
    "maker": "日産",
-   "units": 22059,
-   "latestMonth": 878,
+   "units": 23438,
+   "latestMonth": 785,
    "kind": "軽自動車",
    "id": "日産|サクラ",
    "aliases": [
@@ -3163,8 +3127,8 @@
    "rank": 64,
    "name": "CX-30",
    "maker": "マツダ",
-   "units": 20694,
-   "latestMonth": 1042,
+   "units": 22669,
+   "latestMonth": 916,
    "kind": "登録車",
    "id": "マツダ|CX-30",
    "aliases": [
@@ -3195,8 +3159,8 @@
    "rank": 65,
    "name": "ハイエースワゴン",
    "maker": "トヨタ",
-   "units": 19422,
-   "latestMonth": 1429,
+   "units": 21848,
+   "latestMonth": 1488,
    "kind": "登録車",
    "id": "トヨタ|ハイエースワゴン",
    "aliases": [
@@ -3244,8 +3208,8 @@
    "rank": 66,
    "name": "MAZDA3",
    "maker": "マツダ",
-   "units": 17781,
-   "latestMonth": 896,
+   "units": 18799,
+   "latestMonth": 0,
    "kind": "登録車",
    "id": "マツダ|MAZDA3",
    "aliases": [
@@ -3276,8 +3240,8 @@
    "rank": 67,
    "name": "リーフ",
    "maker": "日産",
-   "units": 16652,
-   "latestMonth": 1227,
+   "units": 17857,
+   "latestMonth": 1205,
    "kind": "登録車",
    "id": "日産|リーフ",
    "aliases": [
@@ -3335,8 +3299,8 @@
    "rank": 68,
    "name": "ロードスター",
    "maker": "マツダ",
-   "units": 16539,
-   "latestMonth": 769,
+   "units": 17638,
+   "latestMonth": 1099,
    "kind": "登録車",
    "id": "マツダ|ロードスター",
    "aliases": [
@@ -3399,8 +3363,8 @@
    "rank": 69,
    "name": "ミニキャブ",
    "maker": "三菱",
-   "units": 14398,
-   "latestMonth": 450,
+   "units": 15664,
+   "latestMonth": 691,
    "kind": "軽自動車",
    "id": "三菱|ミニキャブバン",
    "aliases": [
@@ -3450,7 +3414,7 @@
    "rank": 70,
    "name": "CX-60",
    "maker": "マツダ",
-   "units": 12803,
+   "units": 13616,
    "latestMonth": 0,
    "kind": "登録車",
    "id": "マツダ|CX-60",
@@ -3482,13 +3446,14 @@
    "rank": 71,
    "name": "RX",
    "maker": "レクサス",
-   "units": 12379,
+   "units": 13608,
    "latestMonth": 0,
    "kind": "登録車",
    "id": "レクサス|RX350",
    "aliases": [
     "RX350",
-    "RX500H"
+    "RX500H",
+    "RX350H"
    ],
    "wiki": "https://ja.wikipedia.org/wiki/%E3%83%AC%E3%82%AF%E3%82%B5%E3%82%B9%E3%83%BBRX",
    "gens": [
@@ -3540,16 +3505,71 @@
   },
   {
    "rank": 72,
+   "name": "コペン",
+   "maker": "ダイハツ",
+   "units": 11463,
+   "latestMonth": 35,
+   "kind": "軽自動車",
+   "id": "ダイハツ|コペン",
+   "aliases": [
+    "コペン"
+   ],
+   "wiki": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E3%83%BB%E3%82%B3%E3%83%9A%E3%83%B3",
+   "gens": [
+    {
+     "label": "2代目 LA400K型(2014年-2026年)",
+     "period": "2014年6月19日 - 2026年8月31日",
+     "front": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Daihatsu_COPEN_XPLAY_S_%28DBA-LA400K%29_front.JPG/960px-Daihatsu_COPEN_XPLAY_S_%28DBA-LA400K%29_front.JPG?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Daihatsu_COPEN_XPLAY_S_(DBA-LA400K)_front.JPG",
+      "artist": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0"
+     },
+     "rear": null
+    },
+    {
+     "label": "初代 L880K型(2002年-2012年)",
+     "period": "2002年6月 - 2012年9月",
+     "front": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/2007_Daihatsu_Copen_1.3_Front.jpg/960px-2007_Daihatsu_Copen_1.3_Front.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:2007_Daihatsu_Copen_1.3_Front.jpg",
+      "artist": "Vauxford",
+      "license": "CC BY-SA 4.0"
+     },
+     "rear": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/2007_Daihatsu_Copen_1.3_Rear.jpg/960px-2007_Daihatsu_Copen_1.3_Rear.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:2007_Daihatsu_Copen_1.3_Rear.jpg",
+      "artist": "Vauxford",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "since": "2014-06"
+  },
+  {
+   "rank": 73,
+   "name": "フレアクロスオーバー",
+   "maker": "",
+   "units": 10793,
+   "latestMonth": 393,
+   "kind": "軽自動車",
+   "id": "|フレアクロスオーバー",
+   "aliases": [
+    "フレアクロスオーバー"
+   ],
+   "since": null
+  },
+  {
+   "rank": 74,
    "name": "スクラム",
    "maker": "マツダ",
-   "units": 11787,
-   "latestMonth": 473,
+   "units": 10753,
+   "latestMonth": 413,
    "kind": "軽自動車",
    "id": "マツダ|スクラムバン",
    "aliases": [
     "スクラムバン",
-    "スクラムトラック",
-    "スクラムワゴン"
+    "スクラムトラック"
    ],
    "wiki": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%84%E3%83%80%E3%83%BB%E3%82%B9%E3%82%AF%E3%83%A9%E3%83%A0",
    "gens": [
@@ -3595,102 +3615,11 @@
    "since": "2015-01"
   },
   {
-   "rank": 73,
-   "name": "コペン",
-   "maker": "ダイハツ",
-   "units": 10827,
-   "latestMonth": 85,
-   "kind": "軽自動車",
-   "id": "ダイハツ|コペン",
-   "aliases": [
-    "コペン"
-   ],
-   "wiki": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E3%83%BB%E3%82%B3%E3%83%9A%E3%83%B3",
-   "gens": [
-    {
-     "label": "2代目 LA400K型(2014年-2026年)",
-     "period": "2014年6月19日 - 2026年8月31日",
-     "front": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Daihatsu_COPEN_XPLAY_S_%28DBA-LA400K%29_front.JPG/960px-Daihatsu_COPEN_XPLAY_S_%28DBA-LA400K%29_front.JPG?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Daihatsu_COPEN_XPLAY_S_(DBA-LA400K)_front.JPG",
-      "artist": "Tokumeigakarinoaoshima",
-      "license": "CC BY-SA 4.0"
-     },
-     "rear": null
-    },
-    {
-     "label": "初代 L880K型(2002年-2012年)",
-     "period": "2002年6月 - 2012年9月",
-     "front": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/2007_Daihatsu_Copen_1.3_Front.jpg/960px-2007_Daihatsu_Copen_1.3_Front.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:2007_Daihatsu_Copen_1.3_Front.jpg",
-      "artist": "Vauxford",
-      "license": "CC BY-SA 4.0"
-     },
-     "rear": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/2007_Daihatsu_Copen_1.3_Rear.jpg/960px-2007_Daihatsu_Copen_1.3_Rear.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:2007_Daihatsu_Copen_1.3_Rear.jpg",
-      "artist": "Vauxford",
-      "license": "CC BY-SA 4.0"
-     }
-    }
-   ],
-   "since": "2014-06"
-  },
-  {
-   "rank": 74,
-   "name": "フレアクロスオーバー",
-   "maker": "マツダ",
-   "units": 10039,
-   "latestMonth": 428,
-   "kind": "軽自動車",
-   "id": "マツダ|フレアクロスオーバー",
-   "aliases": [
-    "フレアクロスオーバー"
-   ],
-   "wiki": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%84%E3%83%80%E3%83%BB%E3%83%95%E3%83%AC%E3%82%A2%E3%82%AF%E3%83%AD%E3%82%B9%E3%82%AA%E3%83%BC%E3%83%90%E3%83%BC",
-   "gens": [
-    {
-     "label": "2代目 MS52/92S型(2020年 - )",
-     "period": "2020年2月 -",
-     "front": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Mazda_FLAIR_CROSSOVER_HYBRID_XS_2WD_%285AA-MS92S%29_front.jpg/960px-Mazda_FLAIR_CROSSOVER_HYBRID_XS_2WD_%285AA-MS92S%29_front.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Mazda_FLAIR_CROSSOVER_HYBRID_XS_2WD_(5AA-MS92S)_front.jpg",
-      "artist": "Tokumeigakarinoaoshima",
-      "license": "CC BY-SA 4.0"
-     },
-     "rear": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Mazda_FLAIR_CROSSOVER_HYBRID_XS_2WD_%285AA-MS92S%29_rear.jpg/960px-Mazda_FLAIR_CROSSOVER_HYBRID_XS_2WD_%285AA-MS92S%29_rear.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Mazda_FLAIR_CROSSOVER_HYBRID_XS_2WD_(5AA-MS92S)_rear.jpg",
-      "artist": "Tokumeigakarinoaoshima",
-      "license": "CC BY-SA 4.0"
-     }
-    },
-    {
-     "label": "初代 MS31/41S型(2014年 - 2020年)",
-     "period": "2014年1月 - 2020年2月",
-     "front": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Mazda_FLAIR_CROSSOVER_XS_%28MS31S%29_front.JPG/960px-Mazda_FLAIR_CROSSOVER_XS_%28MS31S%29_front.JPG?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Mazda_FLAIR_CROSSOVER_XS_(MS31S)_front.JPG",
-      "artist": "Tokumeigakarinoaoshima",
-      "license": "CC0"
-     },
-     "rear": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Mazda_FLAIR_CROSSOVER_XS_%28MS31S%29_rear.JPG/960px-Mazda_FLAIR_CROSSOVER_XS_%28MS31S%29_rear.JPG?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Mazda_FLAIR_CROSSOVER_XS_(MS31S)_rear.JPG",
-      "artist": "Tokumeigakarinoaoshima",
-      "license": "CC0"
-     }
-    }
-   ],
-   "since": "2020-02"
-  },
-  {
    "rank": 75,
    "name": "クリッパーリオ",
    "maker": "日産",
-   "units": 9842,
-   "latestMonth": 346,
+   "units": 10540,
+   "latestMonth": 377,
    "kind": "軽自動車",
    "id": "日産|クリッパーリオ",
    "aliases": [
@@ -3748,8 +3677,8 @@
    "rank": 76,
    "name": "サンバー",
    "maker": "スバル",
-   "units": 9641,
-   "latestMonth": 498,
+   "units": 10389,
+   "latestMonth": 409,
    "kind": "軽自動車",
    "id": "スバル|サンバーバン",
    "aliases": [
@@ -3787,8 +3716,8 @@
    "rank": 77,
    "name": "アウトランダー",
    "maker": "三菱",
-   "units": 9219,
-   "latestMonth": 712,
+   "units": 9801,
+   "latestMonth": 582,
    "kind": "登録車",
    "id": "三菱|アウトランダー",
    "aliases": [
@@ -3839,9 +3768,41 @@
   },
   {
    "rank": 78,
+   "name": "スーパーワン",
+   "maker": "ホンダ",
+   "units": 8461,
+   "latestMonth": 1671,
+   "kind": "登録車",
+   "id": "ホンダ|スーパーワン",
+   "aliases": [
+    "スーパーワン"
+   ],
+   "wiki": "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%B3%E3%83%80%E3%83%BBSuper-ONE",
+   "gens": [
+    {
+     "label": "JG6型",
+     "period": "2026年5月22日 - (公式発表:2026年5月21日)",
+     "front": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Honda_Super-ONE_%28ZAA-JG6%29_front.jpg/960px-Honda_Super-ONE_%28ZAA-JG6%29_front.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Honda_Super-ONE_(ZAA-JG6)_front.jpg",
+      "artist": "Tokumeigakarinoaoshima",
+      "license": "CC0"
+     },
+     "rear": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Honda_Super-ONE_%28ZAA-JG6%29_rear.jpg/960px-Honda_Super-ONE_%28ZAA-JG6%29_rear.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Honda_Super-ONE_(ZAA-JG6)_rear.jpg",
+      "artist": "Tokumeigakarinoaoshima",
+      "license": "CC0"
+     }
+    }
+   ],
+   "since": "2026-05"
+  },
+  {
+   "rank": 79,
    "name": "オデッセイ",
    "maker": "ホンダ",
-   "units": 7739,
+   "units": 8340,
    "latestMonth": 0,
    "kind": "登録車",
    "id": "ホンダ|オデッセイ",
@@ -3897,198 +3858,11 @@
    "since": "2013-11"
   },
   {
-   "rank": 79,
-   "name": "スーパーワン",
-   "maker": "ホンダ",
-   "units": 6790,
-   "latestMonth": 2208,
-   "kind": "登録車",
-   "id": "ホンダ|スーパーワン",
-   "aliases": [
-    "スーパーワン"
-   ],
-   "wiki": "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%B3%E3%83%80%E3%83%BBSuper-ONE",
-   "gens": [
-    {
-     "label": "JG6型",
-     "period": "2026年5月22日 - (公式発表:2026年5月21日)",
-     "front": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Honda_Super-ONE_%28ZAA-JG6%29_front.jpg/960px-Honda_Super-ONE_%28ZAA-JG6%29_front.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Honda_Super-ONE_(ZAA-JG6)_front.jpg",
-      "artist": "Tokumeigakarinoaoshima",
-      "license": "CC0"
-     },
-     "rear": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Honda_Super-ONE_%28ZAA-JG6%29_rear.jpg/960px-Honda_Super-ONE_%28ZAA-JG6%29_rear.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Honda_Super-ONE_(ZAA-JG6)_rear.jpg",
-      "artist": "Tokumeigakarinoaoshima",
-      "license": "CC0"
-     }
-    }
-   ],
-   "since": "2026-05"
-  },
-  {
    "rank": 80,
-   "name": "CX-80",
-   "maker": "マツダ",
-   "units": 6387,
-   "latestMonth": 0,
-   "kind": "登録車",
-   "id": "マツダ|CX-80",
-   "aliases": [
-    "CX-80"
-   ],
-   "wiki": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%84%E3%83%80%E3%83%BBCX-80",
-   "gens": [
-    {
-     "label": "KL3P/KL3R3P/KL5S3P",
-     "period": "2024年10月10日 -",
-     "front": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Mazda_CX-80_PHEV_L_Package_%285LA-KL5S3P%29_front.jpg/960px-Mazda_CX-80_PHEV_L_Package_%285LA-KL5S3P%29_front.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Mazda_CX-80_PHEV_L_Package_(5LA-KL5S3P)_front.jpg",
-      "artist": "Tokumeigakarinoaoshima",
-      "license": "CC BY-SA 4.0"
-     },
-     "rear": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Mazda_CX-80_PHEV_L_Package_%285LA-KL5S3P%29_rear.jpg/960px-Mazda_CX-80_PHEV_L_Package_%285LA-KL5S3P%29_rear.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Mazda_CX-80_PHEV_L_Package_(5LA-KL5S3P)_rear.jpg",
-      "artist": "Tokumeigakarinoaoshima",
-      "license": "CC BY-SA 4.0"
-     }
-    }
-   ],
-   "since": "2024-10"
-  },
-  {
-   "rank": 81,
-   "name": "トール",
-   "maker": "ダイハツ",
-   "units": 6333,
-   "latestMonth": 0,
-   "kind": "登録車",
-   "id": "ダイハツ|トール",
-   "aliases": [
-    "トール"
-   ],
-   "wiki": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E3%83%BB%E3%83%88%E3%83%BC%E3%83%AB",
-   "gens": [
-    {
-     "label": "M900S/M910S型",
-     "period": "2016年11月9日 - 2023年12月20日(一時生産停止) 2024年4月19日 -",
-     "front": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Daihatsu_THOR_CUSTOM_G_2WD_%285BA-M900S-GBVE%29_front.jpg/960px-Daihatsu_THOR_CUSTOM_G_2WD_%285BA-M900S-GBVE%29_front.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Daihatsu_THOR_CUSTOM_G_2WD_(5BA-M900S-GBVE)_front.jpg",
-      "artist": "Tokumeigakarinoaoshima",
-      "license": "CC BY-SA 4.0"
-     },
-     "rear": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Daihatsu_THOR_CUSTOM_G_2WD_%285BA-M900S-GBVE%29_rear.jpg/960px-Daihatsu_THOR_CUSTOM_G_2WD_%285BA-M900S-GBVE%29_rear.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Daihatsu_THOR_CUSTOM_G_2WD_(5BA-M900S-GBVE)_rear.jpg",
-      "artist": "Tokumeigakarinoaoshima",
-      "license": "CC BY-SA 4.0"
-     }
-    }
-   ],
-   "since": "2016-11"
-  },
-  {
-   "rank": 82,
-   "name": "シフォン",
-   "maker": "スバル",
-   "units": 6266,
-   "latestMonth": 319,
-   "kind": "軽自動車",
-   "id": "スバル|シフォン",
-   "aliases": [
-    "シフォン"
-   ],
-   "wiki": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%90%E3%83%AB%E3%83%BB%E3%82%B7%E3%83%95%E3%82%A9%E3%83%B3",
-   "gens": [
-    {
-     "label": "2代目 LA650F/660F型(2019年 - )",
-     "period": "2019年7月25日 - (発表:2019年7月16日)",
-     "front": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Subaru_CHIFFON_G_Smart_Assist_%286BA-LA650F%29_front.jpg/960px-Subaru_CHIFFON_G_Smart_Assist_%286BA-LA650F%29_front.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Subaru_CHIFFON_G_Smart_Assist_(6BA-LA650F)_front.jpg",
-      "artist": "Tokumeigakarinoaoshima",
-      "license": "CC BY-SA 4.0"
-     },
-     "rear": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Subaru_CHIFFON_G_Smart_Assist_%286BA-LA650F%29_rear.jpg/960px-Subaru_CHIFFON_G_Smart_Assist_%286BA-LA650F%29_rear.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Subaru_CHIFFON_G_Smart_Assist_(6BA-LA650F)_rear.jpg",
-      "artist": "Tokumeigakarinoaoshima",
-      "license": "CC BY-SA 4.0"
-     }
-    },
-    {
-     "label": "初代 LA600F/610F型(2016年 - 2019年)",
-     "period": "2016年12月13日 - 2019年7月24日",
-     "front": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/1st_generation_Subaru_Chiffon_Custom_R%2C_front_right.jpg/960px-1st_generation_Subaru_Chiffon_Custom_R%2C_front_right.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:1st_generation_Subaru_Chiffon_Custom_R,_front_right.jpg",
-      "artist": "TTTNIS",
-      "license": "CC0"
-     },
-     "rear": null
-    }
-   ],
-   "since": "2019-07"
-  },
-  {
-   "rank": 83,
-   "name": "キャロル",
-   "maker": "マツダ",
-   "units": 6177,
-   "latestMonth": 298,
-   "kind": "軽自動車",
-   "id": "マツダ|キャロル",
-   "aliases": [
-    "キャロル"
-   ],
-   "wiki": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%84%E3%83%80%E3%83%BB%E3%82%AD%E3%83%A3%E3%83%AD%E3%83%AB",
-   "gens": [
-    {
-     "label": "歴史(スズキOEM以降)",
-     "period": "1998年10月 - 2004年9月",
-     "front": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Mazda_CAROL_SG_%28HB12S%29_front.JPG/960px-Mazda_CAROL_SG_%28HB12S%29_front.JPG?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Mazda_CAROL_SG_(HB12S)_front.JPG",
-      "artist": "Tokumeigakarinoaoshima",
-      "license": "CC0"
-     },
-     "rear": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Mazda_CAROL_SG_%28HB12S%29_rear.JPG/960px-Mazda_CAROL_SG_%28HB12S%29_rear.JPG?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Mazda_CAROL_SG_(HB12S)_rear.JPG",
-      "artist": "Tokumeigakarinoaoshima",
-      "license": "CC0"
-     }
-    },
-    {
-     "label": "歴史(自社生産時代)",
-     "period": "1962年2月 - 1970年8月",
-     "front": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Mazda_carol360.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "page": "https://commons.wikimedia.org/wiki/File:Mazda_carol360.jpg",
-      "artist": "Ypy31",
-      "license": "Public domain"
-     },
-     "rear": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Mazda_Carol360_rearview.jpg/960px-Mazda_Carol360_rearview.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Mazda_Carol360_rearview.jpg",
-      "artist": "Tam0031",
-      "license": "CC BY-SA 3.0"
-     }
-    }
-   ],
-   "since": "1998-10"
-  },
-  {
-   "rank": 84,
    "name": "エルグランド",
    "maker": "日産",
-   "units": 6133,
-   "latestMonth": 1317,
+   "units": 7401,
+   "latestMonth": 1268,
    "kind": "登録車",
    "id": "日産|エルグランド",
    "aliases": [
@@ -4138,65 +3912,166 @@
    "since": "2026-07"
   },
   {
-   "rank": 85,
-   "name": "レガシィ",
-   "maker": "スバル",
-   "units": 6129,
+   "rank": 81,
+   "name": "CX-80",
+   "maker": "マツダ",
+   "units": 7055,
    "latestMonth": 0,
    "kind": "登録車",
-   "id": "SUBARU|レガシィ",
+   "id": "マツダ|CX-80",
    "aliases": [
-    "レガシィ"
+    "CX-80"
    ],
-   "wiki": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%90%E3%83%AB%E3%83%BB%E3%83%AC%E3%82%AC%E3%82%B7%E3%82%A3",
+   "wiki": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%84%E3%83%80%E3%83%BBCX-80",
    "gens": [
     {
-     "label": "5代目 BM/BR系(2009年 - 2014年)",
-     "period": "セダン:2009年5月 - 2014年10月 ワゴン:2009年5月 - 2014年6月",
+     "label": "KL3P/KL3R3P/KL5S3P",
+     "period": "2024年10月10日 -",
      "front": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/5th_Subaru_Legacy_2.jpg/960px-5th_Subaru_Legacy_2.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:5th_Subaru_Legacy_2.jpg",
-      "artist": "Kuha455405",
-      "license": "CC BY-SA 3.0"
-     },
-     "rear": null
-    },
-    {
-     "label": "4代目 BL/BP系(2003年 - 2009年)",
-     "period": "2003年5月 - 2009年5月",
-     "front": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/%E3%83%AC%E3%82%AC%E3%82%B7%E3%82%A3_%E3%83%84%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%AF%E3%82%B4%E3%83%B3.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "page": "https://commons.wikimedia.org/wiki/File:%E3%83%AC%E3%82%AC%E3%82%B7%E3%82%A3_%E3%83%84%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%AF%E3%82%B4%E3%83%B3.jpg",
-      "artist": "コンピュータが読み取れる情報は提供されていませんが、 A15ff11300g だと推定されます(著作権の主張に基づく)",
-      "license": "Public domain"
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Mazda_CX-80_PHEV_L_Package_%285LA-KL5S3P%29_front.jpg/960px-Mazda_CX-80_PHEV_L_Package_%285LA-KL5S3P%29_front.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Mazda_CX-80_PHEV_L_Package_(5LA-KL5S3P)_front.jpg",
+      "artist": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0"
      },
      "rear": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Legacy08rear.jpg/960px-Legacy08rear.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Legacy08rear.jpg",
-      "artist": "NSX-Racer",
-      "license": "CC BY-SA 3.0"
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Mazda_CX-80_PHEV_L_Package_%285LA-KL5S3P%29_rear.jpg/960px-Mazda_CX-80_PHEV_L_Package_%285LA-KL5S3P%29_rear.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Mazda_CX-80_PHEV_L_Package_(5LA-KL5S3P)_rear.jpg",
+      "artist": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "since": "2024-10"
+  },
+  {
+   "rank": 82,
+   "name": "トール",
+   "maker": "ダイハツ",
+   "units": 7007,
+   "latestMonth": 674,
+   "kind": "登録車",
+   "id": "ダイハツ|トール",
+   "aliases": [
+    "トール"
+   ],
+   "wiki": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E3%83%BB%E3%83%88%E3%83%BC%E3%83%AB",
+   "gens": [
+    {
+     "label": "M900S/M910S型",
+     "period": "2016年11月9日 - 2023年12月20日(一時生産停止) 2024年4月19日 -",
+     "front": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Daihatsu_THOR_CUSTOM_G_2WD_%285BA-M900S-GBVE%29_front.jpg/960px-Daihatsu_THOR_CUSTOM_G_2WD_%285BA-M900S-GBVE%29_front.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Daihatsu_THOR_CUSTOM_G_2WD_(5BA-M900S-GBVE)_front.jpg",
+      "artist": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0"
+     },
+     "rear": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Daihatsu_THOR_CUSTOM_G_2WD_%285BA-M900S-GBVE%29_rear.jpg/960px-Daihatsu_THOR_CUSTOM_G_2WD_%285BA-M900S-GBVE%29_rear.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Daihatsu_THOR_CUSTOM_G_2WD_(5BA-M900S-GBVE)_rear.jpg",
+      "artist": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "since": "2016-11"
+  },
+  {
+   "rank": 83,
+   "name": "シフォン",
+   "maker": "スバル",
+   "units": 6735,
+   "latestMonth": 240,
+   "kind": "軽自動車",
+   "id": "スバル|シフォン",
+   "aliases": [
+    "シフォン"
+   ],
+   "wiki": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%90%E3%83%AB%E3%83%BB%E3%82%B7%E3%83%95%E3%82%A9%E3%83%B3",
+   "gens": [
+    {
+     "label": "2代目 LA650F/660F型(2019年 - )",
+     "period": "2019年7月25日 - (発表:2019年7月16日)",
+     "front": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Subaru_CHIFFON_G_Smart_Assist_%286BA-LA650F%29_front.jpg/960px-Subaru_CHIFFON_G_Smart_Assist_%286BA-LA650F%29_front.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Subaru_CHIFFON_G_Smart_Assist_(6BA-LA650F)_front.jpg",
+      "artist": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0"
+     },
+     "rear": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Subaru_CHIFFON_G_Smart_Assist_%286BA-LA650F%29_rear.jpg/960px-Subaru_CHIFFON_G_Smart_Assist_%286BA-LA650F%29_rear.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Subaru_CHIFFON_G_Smart_Assist_(6BA-LA650F)_rear.jpg",
+      "artist": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0"
      }
     },
     {
-     "label": "3代目 BE/BH系(1998年 - 2003年)",
-     "period": "1998年6月 - 2003年5月 (セダンのみ1998年12月 - 2003年6月)",
+     "label": "初代 LA600F/610F型(2016年 - 2019年)",
+     "period": "2016年12月13日 - 2019年7月24日",
      "front": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Subaru_Legacy_B4_%2816912117199%29.jpg/960px-Subaru_Legacy_B4_%2816912117199%29.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Subaru_Legacy_B4_(16912117199).jpg",
-      "artist": "Dennis Elzinga",
-      "license": "CC BY 2.0"
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/1st_generation_Subaru_Chiffon_Custom_R%2C_front_right.jpg/960px-1st_generation_Subaru_Chiffon_Custom_R%2C_front_right.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:1st_generation_Subaru_Chiffon_Custom_R,_front_right.jpg",
+      "artist": "TTTNIS",
+      "license": "CC0"
      },
      "rear": null
     }
    ],
-   "since": "2009-05"
+   "since": "2019-07"
   },
   {
-   "rank": 86,
+   "rank": 84,
+   "name": "キャロル",
+   "maker": "マツダ",
+   "units": 6719,
+   "latestMonth": 251,
+   "kind": "軽自動車",
+   "id": "マツダ|キャロル",
+   "aliases": [
+    "キャロル"
+   ],
+   "wiki": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%84%E3%83%80%E3%83%BB%E3%82%AD%E3%83%A3%E3%83%AD%E3%83%AB",
+   "gens": [
+    {
+     "label": "歴史(スズキOEM以降)",
+     "period": "1998年10月 - 2004年9月",
+     "front": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Mazda_CAROL_SG_%28HB12S%29_front.JPG/960px-Mazda_CAROL_SG_%28HB12S%29_front.JPG?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Mazda_CAROL_SG_(HB12S)_front.JPG",
+      "artist": "Tokumeigakarinoaoshima",
+      "license": "CC0"
+     },
+     "rear": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Mazda_CAROL_SG_%28HB12S%29_rear.JPG/960px-Mazda_CAROL_SG_%28HB12S%29_rear.JPG?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Mazda_CAROL_SG_(HB12S)_rear.JPG",
+      "artist": "Tokumeigakarinoaoshima",
+      "license": "CC0"
+     }
+    },
+    {
+     "label": "歴史(自社生産時代)",
+     "period": "1962年2月 - 1970年8月",
+     "front": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Mazda_carol360.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Mazda_carol360.jpg",
+      "artist": "Ypy31",
+      "license": "Public domain"
+     },
+     "rear": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Mazda_Carol360_rearview.jpg/960px-Mazda_Carol360_rearview.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Mazda_Carol360_rearview.jpg",
+      "artist": "Tam0031",
+      "license": "CC BY-SA 3.0"
+     }
+    }
+   ],
+   "since": "1998-10"
+  },
+  {
+   "rank": 85,
    "name": "ステラ",
    "maker": "スバル",
-   "units": 5979,
-   "latestMonth": 345,
+   "units": 6711,
+   "latestMonth": 361,
    "kind": "軽自動車",
    "id": "スバル|ステラ",
    "aliases": [
@@ -4251,50 +4126,106 @@
    "since": "2025-06"
   },
   {
-   "rank": 87,
-   "name": "フレア",
-   "maker": "マツダ",
-   "units": 5110,
-   "latestMonth": 212,
-   "kind": "軽自動車",
-   "id": "マツダ|フレア",
+   "rank": 86,
+   "name": "レガシィ",
+   "maker": "スバル",
+   "units": 6129,
+   "latestMonth": 0,
+   "kind": "登録車",
+   "id": "SUBARU|レガシィ",
    "aliases": [
-    "フレア"
+    "レガシィ"
    ],
-   "wiki": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%84%E3%83%80%E3%83%BB%E3%83%95%E3%83%AC%E3%82%A2",
+   "wiki": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%90%E3%83%AB%E3%83%BB%E3%83%AC%E3%82%AC%E3%82%B7%E3%82%A3",
    "gens": [
     {
-     "label": "2代目 MJ55S/95S型(2017年 - )",
-     "period": "2017年3月 -",
+     "label": "5代目 BM/BR系(2009年 - 2014年)",
+     "period": "セダン:2009年5月 - 2014年10月 ワゴン:2009年5月 - 2014年6月",
      "front": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/The_frontview_of_Mazda_FLAIR_HYBRID_XS_%28DAA-MJ55S%29.jpg/960px-The_frontview_of_Mazda_FLAIR_HYBRID_XS_%28DAA-MJ55S%29.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:The_frontview_of_Mazda_FLAIR_HYBRID_XS_(DAA-MJ55S).jpg",
-      "artist": "Tokumeigakarinoaoshima",
-      "license": "CC BY-SA 4.0"
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/5th_Subaru_Legacy_2.jpg/960px-5th_Subaru_Legacy_2.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:5th_Subaru_Legacy_2.jpg",
+      "artist": "Kuha455405",
+      "license": "CC BY-SA 3.0"
+     },
+     "rear": null
+    },
+    {
+     "label": "4代目 BL/BP系(2003年 - 2009年)",
+     "period": "2003年5月 - 2009年5月",
+     "front": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/%E3%83%AC%E3%82%AC%E3%82%B7%E3%82%A3_%E3%83%84%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%AF%E3%82%B4%E3%83%B3.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:%E3%83%AC%E3%82%AC%E3%82%B7%E3%82%A3_%E3%83%84%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%AF%E3%82%B4%E3%83%B3.jpg",
+      "artist": "コンピュータが読み取れる情報は提供されていませんが、 A15ff11300g だと推定されます(著作権の主張に基づく)",
+      "license": "Public domain"
      },
      "rear": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/The_rearview_of_Mazda_FLAIR_HYBRID_XS_%28DAA-MJ55S%29.jpg/960px-The_rearview_of_Mazda_FLAIR_HYBRID_XS_%28DAA-MJ55S%29.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:The_rearview_of_Mazda_FLAIR_HYBRID_XS_(DAA-MJ55S).jpg",
-      "artist": "Tokumeigakarinoaoshima",
-      "license": "CC BY-SA 4.0"
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Legacy08rear.jpg/960px-Legacy08rear.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Legacy08rear.jpg",
+      "artist": "NSX-Racer",
+      "license": "CC BY-SA 3.0"
      }
     },
     {
-     "label": "初代 MJ34S/44S型(2012年 - 2017年)",
-     "period": "2012年10月 - 2017年3月",
+     "label": "3代目 BE/BH系(1998年 - 2003年)",
+     "period": "1998年6月 - 2003年5月 (セダンのみ1998年12月 - 2003年6月)",
      "front": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Mazda_FLAIR_HS_%28MJ44S%29_front.JPG/960px-Mazda_FLAIR_HS_%28MJ44S%29_front.JPG?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Mazda_FLAIR_HS_(MJ44S)_front.JPG",
-      "artist": "Tokumeigakarinoaoshima",
-      "license": "CC0"
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Subaru_Legacy_B4_%2816912117199%29.jpg/960px-Subaru_Legacy_B4_%2816912117199%29.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Subaru_Legacy_B4_(16912117199).jpg",
+      "artist": "Dennis Elzinga",
+      "license": "CC BY 2.0"
      },
      "rear": null
     }
    ],
-   "since": "2017-03"
+   "since": "2009-05"
+  },
+  {
+   "rank": 87,
+   "name": "JPN TAXI",
+   "maker": "トヨタ",
+   "units": 5895,
+   "latestMonth": 738,
+   "kind": "登録車",
+   "id": "トヨタ|JPN TAXI",
+   "aliases": [
+    "JPN TAXI"
+   ],
+   "wiki": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%A8%E3%82%BF%E3%83%BB%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E3%82%BF%E3%82%AF%E3%82%B7%E3%83%BC",
+   "gens": [
+    {
+     "label": "NTP10型{{efn2|「DAA-NTP10」から「6AA-NTP10」へ変更(識別記号の変更): 自動車の排ガス基準・規制レベルが2018年排出ガス規制(平成30年規制)に対応したハイブリッド車(6AA)として区別されたため。}}",
+     "period": "2017年10月23日 -",
+     "front": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/TOYOTA_JPNTAXI_NIHONKOTSU_TAXI_004.jpg/960px-TOYOTA_JPNTAXI_NIHONKOTSU_TAXI_004.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:TOYOTA_JPNTAXI_NIHONKOTSU_TAXI_004.jpg",
+      "artist": "Vlchang",
+      "license": "CC BY-SA 4.0"
+     },
+     "rear": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/The_rearview_of_Toyota_JPN_TAXI_Takumi_%28DAA-NTP10-AHXGN%29_as_a_taxi_of_Yuko_Taxi.jpg/960px-The_rearview_of_Toyota_JPN_TAXI_Takumi_%28DAA-NTP10-AHXGN%29_as_a_taxi_of_Yuko_Taxi.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:The_rearview_of_Toyota_JPN_TAXI_Takumi_(DAA-NTP10-AHXGN)_as_a_taxi_of_Yuko_Taxi.jpg",
+      "artist": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "since": "2017-10"
   },
   {
    "rank": 88,
+   "name": "フレア",
+   "maker": "",
+   "units": 5532,
+   "latestMonth": 183,
+   "kind": "軽自動車",
+   "id": "|フレア",
+   "aliases": [
+    "フレア"
+   ],
+   "since": null
+  },
+  {
+   "rank": 89,
    "name": "エクリプスクロス",
    "maker": "三菱",
    "units": 4629,
@@ -4340,38 +4271,6 @@
     }
    ],
    "since": "2025-01"
-  },
-  {
-   "rank": 89,
-   "name": "JPN TAXI",
-   "maker": "トヨタ",
-   "units": 4483,
-   "latestMonth": 731,
-   "kind": "登録車",
-   "id": "トヨタ|JPN TAXI",
-   "aliases": [
-    "JPN TAXI"
-   ],
-   "wiki": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%A8%E3%82%BF%E3%83%BB%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E3%82%BF%E3%82%AF%E3%82%B7%E3%83%BC",
-   "gens": [
-    {
-     "label": "NTP10型{{efn2|「DAA-NTP10」から「6AA-NTP10」へ変更(識別記号の変更): 自動車の排ガス基準・規制レベルが2018年排出ガス規制(平成30年規制)に対応したハイブリッド車(6AA)として区別されたため。}}",
-     "period": "2017年10月23日 -",
-     "front": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/TOYOTA_JPNTAXI_NIHONKOTSU_TAXI_004.jpg/960px-TOYOTA_JPNTAXI_NIHONKOTSU_TAXI_004.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:TOYOTA_JPNTAXI_NIHONKOTSU_TAXI_004.jpg",
-      "artist": "Vlchang",
-      "license": "CC BY-SA 4.0"
-     },
-     "rear": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/The_rearview_of_Toyota_JPN_TAXI_Takumi_%28DAA-NTP10-AHXGN%29_as_a_taxi_of_Yuko_Taxi.jpg/960px-The_rearview_of_Toyota_JPN_TAXI_Takumi_%28DAA-NTP10-AHXGN%29_as_a_taxi_of_Yuko_Taxi.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:The_rearview_of_Toyota_JPN_TAXI_Takumi_(DAA-NTP10-AHXGN)_as_a_taxi_of_Yuko_Taxi.jpg",
-      "artist": "Tokumeigakarinoaoshima",
-      "license": "CC BY-SA 4.0"
-     }
-    }
-   ],
-   "since": "2017-10"
   },
   {
    "rank": 90,
@@ -4425,7 +4324,7 @@
    "rank": 91,
    "name": "CX-3",
    "maker": "マツダ",
-   "units": 3561,
+   "units": 4107,
    "latestMonth": 0,
    "kind": "登録車",
    "id": "マツダ|CX-3",
@@ -4457,8 +4356,8 @@
    "rank": 92,
    "name": "プレオ",
    "maker": "スバル",
-   "units": 3541,
-   "latestMonth": 188,
+   "units": 3816,
+   "latestMonth": 134,
    "kind": "軽自動車",
    "id": "スバル|プレオ",
    "aliases": [
@@ -4564,8 +4463,8 @@
    "rank": 94,
    "name": "eKクロス EV",
    "maker": "三菱",
-   "units": 2600,
-   "latestMonth": 110,
+   "units": 2736,
+   "latestMonth": 76,
    "kind": "軽自動車",
    "id": "三菱|eKクロス EV",
    "aliases": [
@@ -4589,6 +4488,38 @@
   },
   {
    "rank": 95,
+   "name": "e SKY",
+   "maker": "スズキ",
+   "units": 2522,
+   "latestMonth": 2522,
+   "kind": "軽自動車",
+   "id": "スズキ|e SKY",
+   "aliases": [
+    "e SKY"
+   ],
+   "wiki": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%82%BA%E3%82%AD%E3%83%BBe%20SKY",
+   "gens": [
+    {
+     "label": "KBAAS型",
+     "period": "2026年11月16日 - (発表:2026年10月6日)",
+     "front": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Suzuki_e_SKY_X_%28ZAA-KBAAS%29_front.jpg/960px-Suzuki_e_SKY_X_%28ZAA-KBAAS%29_front.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Suzuki_e_SKY_X_(ZAA-KBAAS)_front.jpg",
+      "artist": "Tokumeigakarinoaoshima",
+      "license": "CC0"
+     },
+     "rear": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Suzuki_e_SKY_X_%28ZAA-KBAAS%29_rear.jpg/960px-Suzuki_e_SKY_X_%28ZAA-KBAAS%29_rear.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Suzuki_e_SKY_X_(ZAA-KBAAS)_rear.jpg",
+      "artist": "Tokumeigakarinoaoshima",
+      "license": "CC0"
+     }
+    }
+   ],
+   "since": "2026-11"
+  },
+  {
+   "rank": 96,
    "name": "LM",
    "maker": "レクサス",
    "units": 2099,
@@ -4636,7 +4567,33 @@
    "since": "2023-12"
   },
   {
-   "rank": 96,
+   "rank": 97,
+   "name": "スクラムワゴン",
+   "maker": "",
+   "units": 2054,
+   "latestMonth": 87,
+   "kind": "軽自動車",
+   "id": "|スクラムワゴン",
+   "aliases": [
+    "スクラムワゴン"
+   ],
+   "since": null
+  },
+  {
+   "rank": 98,
+   "name": "RACCO",
+   "maker": "BYD",
+   "units": 1541,
+   "latestMonth": 286,
+   "kind": "軽自動車",
+   "id": "BYD|RACCO",
+   "aliases": [
+    "RACCO"
+   ],
+   "since": null
+  },
+  {
+   "rank": 99,
    "name": "デリカD:2",
    "maker": "三菱",
    "units": 1298,
@@ -4690,7 +4647,7 @@
    "since": "2020-12"
   },
   {
-   "rank": 97,
+   "rank": 100,
    "name": "レックス",
    "maker": "スバル",
    "units": 1276,
@@ -4744,75 +4701,11 @@
    "since": "2022-11"
   },
   {
-   "rank": 98,
-   "name": "RACCO",
-   "maker": "BYD",
-   "units": 1255,
-   "latestMonth": 607,
-   "kind": "軽自動車",
-   "id": "BYD|RACCO",
-   "aliases": [
-    "RACCO"
-   ],
-   "since": null
-  },
-  {
-   "rank": 99,
-   "name": "e-ハイゼットカーゴ/e-アトレー",
-   "maker": "ダイハツ",
-   "units": 1052,
-   "latestMonth": 35,
-   "kind": "軽自動車",
-   "id": "ダイハツ|e-ハイゼットカーゴ/e-アトレー",
-   "aliases": [
-    "e-ハイゼットカーゴ/e-アトレー"
-   ],
-   "since": null
-  },
-  {
-   "rank": 100,
-   "name": "WRX",
-   "maker": "スバル",
-   "units": 949,
-   "latestMonth": 0,
-   "kind": "登録車",
-   "id": "SUBARU|WRX",
-   "aliases": [
-    "WRX"
-   ],
-   "wiki": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%90%E3%83%AB%E3%83%BBWRX",
-   "gens": [
-    {
-     "label": "2代目 VB系(2021年 - )",
-     "period": "日本: 2021年11月25日 - 米国: 2022年 - 2026年予定",
-     "front": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/The_frontview_of_Subaru_WRX_S4_STI_Sport_R_EX_%285BA-VBH%29.jpg/960px-The_frontview_of_Subaru_WRX_S4_STI_Sport_R_EX_%285BA-VBH%29.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:The_frontview_of_Subaru_WRX_S4_STI_Sport_R_EX_(5BA-VBH).jpg",
-      "artist": "Tokumeigakarinoaoshima",
-      "license": "CC BY-SA 4.0"
-     },
-     "rear": null
-    },
-    {
-     "label": "初代 VA系(2014年 - 2021年)",
-     "period": "*STI: 2014年8月25日 - 2019年12月23日",
-     "front": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Subaru_WRX_S4_2.0GT-S_EyeSight_%28DBA-VAG%29_front.jpg/960px-Subaru_WRX_S4_2.0GT-S_EyeSight_%28DBA-VAG%29_front.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Subaru_WRX_S4_2.0GT-S_EyeSight_(DBA-VAG)_front.jpg",
-      "artist": "Tokumeigakarinoaoshima",
-      "license": "CC BY-SA 4.0"
-     },
-     "rear": null
-    }
-   ],
-   "since": "2021-11"
-  },
-  {
-   "rank": 103,
+   "rank": 105,
    "name": "トレイルシーカー",
    "maker": "スバル",
    "units": 750,
-   "latestMonth": 750,
+   "latestMonth": 0,
    "kind": "登録車",
    "id": "SUBARU|トレイルシーカー",
    "aliases": [
@@ -4834,6 +4727,70 @@
       "page": "https://commons.wikimedia.org/wiki/File:2026_Subaru_Trailseeker_ET-HS_rear.jpg",
       "artist": "TTTNIS",
       "license": "CC0"
+     }
+    }
+   ],
+   "since": "2026-04"
+  },
+  {
+   "rank": 106,
+   "name": "インサイト",
+   "maker": "ホンダ",
+   "units": 595,
+   "latestMonth": 595,
+   "kind": "登録車",
+   "id": "ホンダ|インサイト",
+   "aliases": [
+    "インサイト"
+   ],
+   "wiki": "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%B3%E3%83%80%E3%83%BB%E3%82%A4%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%88",
+   "gens": [
+    {
+     "label": "4代目 RM7型(2026年 - )",
+     "period": "2026年4月 -",
+     "front": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Honda_INSIGHT_%28ZAA-RM7%29_front.jpg/960px-Honda_INSIGHT_%28ZAA-RM7%29_front.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Honda_INSIGHT_(ZAA-RM7)_front.jpg",
+      "artist": "Tokumeigakarinoaoshima",
+      "license": "CC0"
+     },
+     "rear": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Honda_INSIGHT_%28ZAA-RM7%29_rear_%28cropped%29.jpg/960px-Honda_INSIGHT_%28ZAA-RM7%29_rear_%28cropped%29.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Honda_INSIGHT_(ZAA-RM7)_rear_(cropped).jpg",
+      "artist": "Tokumeigakarinoaoshima",
+      "license": "CC0"
+     }
+    },
+    {
+     "label": "3代目 ZE4型(2018年 - 2022年)",
+     "period": "北米 : 2018年6月 - 2022年9月 日本 : 2018年12月 - 2022年12月",
+     "front": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Honda_INSIGHT_EX_%286AA-ZE4%29_front.jpg/960px-Honda_INSIGHT_EX_%286AA-ZE4%29_front.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Honda_INSIGHT_EX_(6AA-ZE4)_front.jpg",
+      "artist": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0"
+     },
+     "rear": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Honda_INSIGHT_EX_%286AA-ZE4%29_rear.jpg/960px-Honda_INSIGHT_EX_%286AA-ZE4%29_rear.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Honda_INSIGHT_EX_(6AA-ZE4)_rear.jpg",
+      "artist": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0"
+     }
+    },
+    {
+     "label": "2代目 ZE2/3型(2009年 - 2014年)",
+     "period": "2009年2月 - 2014年3月",
+     "front": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/2ndInsight.jpg/960px-2ndInsight.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:2ndInsight.jpg",
+      "artist": "Ypy31",
+      "license": "Public domain"
+     },
+     "rear": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/2ndInsightrear.jpg/960px-2ndInsightrear.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:2ndInsightrear.jpg",
+      "artist": "Ypy31",
+      "license": "Public domain"
      }
     }
    ],
@@ -5000,7 +4957,7 @@
     "height": 96,
     "page": "https://commons.wikimedia.org/wiki/File:Lexus_Logo.svg",
     "artist": "Glebushko0703",
-    "license": "CC0"
+    "license": "Public domain"
    }
   },
   {
