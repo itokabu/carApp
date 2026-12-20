@@ -41,7 +41,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.794Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "スズキ|スペーシア|{}": {
   "wiki": "スズキ・スペーシア",
@@ -80,7 +80,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.794Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "トヨタ|ヤリス|{}": {
   "wiki": "トヨタ・ヤリス",
@@ -129,7 +129,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.794Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "トヨタ|カローラ|{}": {
   "wiki": "トヨタ・カローラ",
@@ -178,7 +178,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.794Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "ダイハツ|タント|{}": {
   "wiki": "ダイハツ・タント",
@@ -217,7 +217,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.794Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "ダイハツ|ムーヴ|{}": {
   "wiki": "ダイハツ・ムーヴ",
@@ -261,7 +261,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.794Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "トヨタ|シエンタ|{}": {
   "wiki": "トヨタ・シエンタ",
@@ -294,7 +294,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.794Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "トヨタ|ライズ|{}": {
   "wiki": "トヨタ・ライズ",
@@ -316,7 +316,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.794Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "トヨタ|ルーミー|{}": {
   "wiki": "トヨタ・ルーミー",
@@ -338,7 +338,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.794Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "スズキ|ジムニー|{}": {
   "wiki": "スズキ・ジムニー",
@@ -377,7 +377,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.794Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "ホンダ|フリード|{}": {
   "wiki": "ホンダ・フリード",
@@ -410,30 +410,30 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.794Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "スズキ|ハスラー|{}": {
   "wiki": "スズキ・ハスラー",
   "gens": [
    {
-    "label": "2代目(MR52S/MR92S型 2020年-)",
+    "label": "2代目(MR52S/MR92S型 2020年 - )",
     "period": "2020年1月20日 - (発表・2019年12月24日)",
     "front": {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/2020-2022_Suzuki_Hustler_Hybrid_X.jpg/960px-2020-2022_Suzuki_Hustler_Hybrid_X.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:2020-2022_Suzuki_Hustler_Hybrid_X.jpg",
-     "artist": "TTTNIS",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Suzuki_HUSTLER_HYBRID_X_TURBO_2WD_%284AA-MR52S-HTXB-ZN4%29_front.jpg/960px-Suzuki_HUSTLER_HYBRID_X_TURBO_2WD_%284AA-MR52S-HTXB-ZN4%29_front.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Suzuki_HUSTLER_HYBRID_X_TURBO_2WD_(4AA-MR52S-HTXB-ZN4)_front.jpg",
+     "artist": "Tokumeigakarinoaoshima",
      "license": "CC0"
     },
     "rear": {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/2020-2022_Suzuki_Hustler_Hybrid_X_rear.jpg/960px-2020-2022_Suzuki_Hustler_Hybrid_X_rear.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:2020-2022_Suzuki_Hustler_Hybrid_X_rear.jpg",
-     "artist": "TTTNIS",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Suzuki_HUSTLER_HYBRID_X_TURBO_2WD_%284AA-MR52S-HTXB-ZN4%29_rear.jpg/960px-Suzuki_HUSTLER_HYBRID_X_TURBO_2WD_%284AA-MR52S-HTXB-ZN4%29_rear.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Suzuki_HUSTLER_HYBRID_X_TURBO_2WD_(4AA-MR52S-HTXB-ZN4)_rear.jpg",
+     "artist": "Tokumeigakarinoaoshima",
      "license": "CC0"
     }
    },
    {
-    "label": "初代(MR31S/MR41S型 2014年-2019年)",
-    "period": "2014年1月8日- 2019年12月27日 (発表・2013年12月24日)",
+    "label": "初代(MR31S/MR41S型 2014年 - 2019年)",
+    "period": "2014年1月8日 - [2019年]]12月27日 (発表・2013年12月24日)",
     "front": {
      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/2015-2019_Suzuki_Hustler_G.jpg/960px-2015-2019_Suzuki_Hustler_G.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "page": "https://commons.wikimedia.org/wiki/File:2015-2019_Suzuki_Hustler_G.jpg",
@@ -448,7 +448,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.794Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "トヨタ|アルファード|{}": {
   "wiki": "トヨタ・アルファード",
@@ -497,7 +497,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.794Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "日産|ルークス|{}": {
   "wiki": "日産・ルークス",
@@ -551,7 +551,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.794Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "ダイハツ|アトレー/ハイゼットカーゴ|{}": {
   "wiki": "ダイハツ・アトレー",
@@ -590,7 +590,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.794Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "トヨタ|ヴォクシー|{}": {
   "wiki": "トヨタ・ヴォクシー",
@@ -639,7 +639,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.794Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "トヨタ|ノア|{}": {
   "wiki": "トヨタ・ノア",
@@ -688,7 +688,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.794Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "日産|ノート|{}": {
   "wiki": "日産・ノート",
@@ -737,7 +737,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.794Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "トヨタ|アクア|{}": {
   "wiki": "トヨタ・アクア",
@@ -775,7 +775,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.794Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "日産|セレナ|{}": {
   "wiki": "日産・セレナ",
@@ -824,7 +824,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.794Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "ダイハツ|ハイゼットトラック|{}": {
   "wiki": "ダイハツ・ハイゼット",
@@ -868,7 +868,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.794Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "ホンダ|ヴェゼル|{}": {
   "wiki": "ホンダ・ヴェゼル",
@@ -906,7 +906,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.794Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "スズキ|ワゴンR|{}": {
   "wiki": "スズキ・ワゴンR",
@@ -955,7 +955,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.794Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "三菱|デリカミニ/eK|{\"wiki\":\"三菱・デリカミニ\"}": {
   "wiki": "三菱・デリカミニ",
@@ -993,7 +993,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.794Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "ホンダ|ステップワゴン|{}": {
   "wiki": "ホンダ・ステップワゴン",
@@ -1032,7 +1032,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.794Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "スズキ|エブリイ|{}": {
   "wiki": "スズキ・エブリイ",
@@ -1076,7 +1076,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.794Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "トヨタ|プリウス|{}": {
   "wiki": "トヨタ・プリウス",
@@ -1125,7 +1125,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "スズキ|キャリイ|{}": {
   "wiki": "スズキ・キャリイ",
@@ -1169,7 +1169,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.794Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "トヨタ|ランドクルーザー|{\"wiki\":\"トヨタ・ランドクルーザー250\"}": {
   "wiki": "トヨタ・ランドクルーザー250",
@@ -1191,7 +1191,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.794Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "スズキ|ソリオ|{}": {
   "wiki": "スズキ・ソリオ",
@@ -1230,7 +1230,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "スズキ|アルト|{}": {
   "wiki": "スズキ・アルト",
@@ -1279,7 +1279,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "ダイハツ|ミラ|{\"wiki\":\"ダイハツ・ミライース\",\"name\":\"ミライース\"}": {
   "wiki": "ダイハツ・ミライース",
@@ -1312,7 +1312,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "ホンダ|フィット|{}": {
   "wiki": "ホンダ・フィット",
@@ -1350,8 +1350,8 @@
     "front": {
      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/2010_Honda_Fit_1.3.jpg/960px-2010_Honda_Fit_1.3.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "page": "https://commons.wikimedia.org/wiki/File:2010_Honda_Fit_1.3.jpg",
-     "artist": "不明",
-     "license": ""
+     "artist": "TTTNIS",
+     "license": "CC0"
     },
     "rear": {
      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/2010_Honda_Fit_1.3_rear.jpg/960px-2010_Honda_Fit_1.3_rear.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -1361,7 +1361,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "トヨタ|ハリアー|{}": {
   "wiki": "トヨタ・ハリアー",
@@ -1415,7 +1415,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "トヨタ|クラウン|{}": {
   "wiki": "トヨタ・クラウン",
@@ -1459,7 +1459,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "ダイハツ|タフト|{}": {
   "wiki": "ダイハツ・タフト",
@@ -1487,7 +1487,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "トヨタ|RAV4|{}": {
   "wiki": "トヨタ・RAV4",
@@ -1536,7 +1536,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "日産|デイズ|{}": {
   "wiki": "日産・デイズ",
@@ -1574,7 +1574,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "トヨタ|ヴェルファイア|{}": {
   "wiki": "トヨタ・ヴェルファイア",
@@ -1623,7 +1623,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "日産|クリッパー|{\"wiki\":\"日産・クリッパーバン\"}": {
   "wiki": "日産・クリッパーバン",
@@ -1672,7 +1672,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "マツダ|CX-5|{}": {
   "wiki": "マツダ・CX-5",
@@ -1716,7 +1716,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "三菱|デリカD5|{\"name\":\"デリカD:5\"}": {
   "wiki": "三菱・デリカD:5",
@@ -1725,15 +1725,15 @@
     "label": "CV1W/CV2W/CV4W/CV5W型",
     "period": "2007年1月 -",
     "front": {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/MITSUBISHI_DELICA_D5_URBAN_GEAR_2019_01_%28cropped%29.jpg/960px-MITSUBISHI_DELICA_D5_URBAN_GEAR_2019_01_%28cropped%29.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:MITSUBISHI_DELICA_D5_URBAN_GEAR_2019_01_(cropped).jpg",
-     "artist": "CEFICEFI",
-     "license": "CC BY-SA 4.0"
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Mitsubishi_Delica_D5_003.JPG/960px-Mitsubishi_Delica_D5_003.JPG?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Delica_D5_003.JPG",
+     "artist": "Tennen-Gas",
+     "license": "CC BY-SA 3.0"
     },
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "SUBARU|フォレスター|{}": {
   "wiki": "スバル・フォレスター",
@@ -1787,7 +1787,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "SUBARU|インプレッサ|{}": {
   "wiki": "スバル・インプレッサ",
@@ -1836,7 +1836,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "ホンダ|N-VAN|{}": {
   "wiki": "ホンダ・N-VAN",
@@ -1891,7 +1891,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "マツダ|MAZDA2|{}": {
   "wiki": "マツダ・MAZDA2",
@@ -1945,7 +1945,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "スズキ|スイフト|{}": {
   "wiki": "スズキ・スイフト",
@@ -1999,7 +1999,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "スズキ|エブリイワゴン|{}": {
   "wiki": "スズキ・エブリイ",
@@ -2043,7 +2043,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "ホンダ|WR-V|{}": {
   "wiki": "ホンダ・WR-V",
@@ -2092,7 +2092,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "ホンダ|ZR-V|{}": {
   "wiki": "ホンダ・ZR-V",
@@ -2114,7 +2114,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "レクサス|NX350H|{\"name\":\"NX\"}": {
   "wiki": "レクサス・NX",
@@ -2152,7 +2152,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "日産|エクストレイル|{}": {
   "wiki": "日産・エクストレイル",
@@ -2201,7 +2201,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "ホンダ|シビック|{}": {
   "wiki": "ホンダ・シビック",
@@ -2250,7 +2250,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "レクサス|LBX|{}": {
   "wiki": "レクサス・LBX",
@@ -2267,7 +2267,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "スズキ|クロスビー|{}": {
   "wiki": "スズキ・クロスビー",
@@ -2289,7 +2289,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "ホンダ|N-ONE|{}": {
   "wiki": "ホンダ・N-ONE",
@@ -2322,7 +2322,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "ダイハツ|ロッキー|{}": {
   "wiki": "ダイハツ・ロッキー",
@@ -2355,7 +2355,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "スズキ|フロンクス|{}": {
   "wiki": "スズキ・フロンクス",
@@ -2377,7 +2377,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "SUBARU|レヴォーグ|{}": {
   "wiki": "スバル・レヴォーグ",
@@ -2415,7 +2415,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "マツダ|フレアワゴン|{}": {
   "wiki": "マツダ・フレアワゴン",
@@ -2503,7 +2503,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "日産|サクラ|{}": {
   "wiki": "日産・サクラ",
@@ -2525,7 +2525,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "マツダ|CX-30|{}": {
   "wiki": "マツダ・CX-30",
@@ -2547,7 +2547,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "日産|キックス|{}": {
   "wiki": "日産・キックス",
@@ -2569,7 +2569,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "トヨタ|ハイエースワゴン|{}": {
   "wiki": "トヨタ・ハイエース",
@@ -2608,7 +2608,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "マツダ|MAZDA3|{}": {
   "wiki": "マツダ・MAZDA3",
@@ -2630,7 +2630,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "日産|リーフ|{}": {
   "wiki": "日産・リーフ",
@@ -2679,7 +2679,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "マツダ|ロードスター|{}": {
   "wiki": "マツダ・ロードスター",
@@ -2733,7 +2733,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "マツダ|CX-60|{}": {
   "wiki": "マツダ・CX-60",
@@ -2755,7 +2755,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "日産|クリッパーリオ|{}": {
   "wiki": "日産・クリッパーリオ",
@@ -2804,7 +2804,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "マツダ|フレアクロスオーバー|{}": {
   "wiki": "マツダ・フレアクロスオーバー",
@@ -2886,7 +2886,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "ダイハツ|コペン|{}": {
   "wiki": "ダイハツ・コペン",
@@ -2919,7 +2919,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "レクサス|RX350|{}": {
   "wiki": "レクサス・RX",
@@ -2968,7 +2968,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "ホンダ|オデッセイ|{}": {
   "wiki": "ホンダ・オデッセイ",
@@ -3017,7 +3017,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "スズキ|スペーシアベース|{}": {
   "wiki": "スズキ・スペーシア",
@@ -3056,7 +3056,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "マツダ|スクラムバン|{}": {
   "wiki": "マツダ・スクラム",
@@ -3100,7 +3100,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "SUBARU|レガシィ|{}": {
   "wiki": "スバル・レガシィ",
@@ -3144,7 +3144,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "三菱|ミニキャブバン|{}": {
   "wiki": "三菱・ミニキャブ",
@@ -3183,7 +3183,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "マツダ|CX-80|{}": {
   "wiki": "マツダ・CX-80",
@@ -3205,7 +3205,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "ダイハツ|トール|{}": {
   "wiki": "ダイハツ・トール",
@@ -3227,7 +3227,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "スバル|シフォン|{}": {
   "wiki": "スバル・シフォン",
@@ -3260,7 +3260,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "マツダ|キャロル|{}": {
   "wiki": "マツダ・キャロル",
@@ -3298,7 +3298,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "スバル|ステラ|{}": {
   "wiki": "スバル・ステラ",
@@ -3347,7 +3347,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "日産|エルグランド|{}": {
   "wiki": "日産・エルグランド",
@@ -3391,7 +3391,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "マツダ|フレア|{}": {
   "wiki": "マツダ・フレア",
@@ -3462,7 +3462,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "ホンダ|スーパーワン|{\"wiki\":\"ホンダ・Super-ONE\"}": {
   "wiki": "ホンダ・Super-ONE",
@@ -3484,7 +3484,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "スバル|サンバーバン|{}": {
   "wiki": "スバル・サンバー",
@@ -3512,7 +3512,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "トヨタ|86|{}": {
   "wiki": "トヨタ・86",
@@ -3550,7 +3550,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "スバル|サンバートラック|{}": {
   "wiki": "スバル・サンバー",
@@ -3578,7 +3578,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "三菱|ミニキャブ EV/ミーブ|{}": {
   "wiki": "三菱・ミニキャブ",
@@ -3617,7 +3617,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "三菱|ミニキャブトラック|{}": {
   "wiki": "三菱・ミニキャブ",
@@ -3656,7 +3656,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "日産|フェアレディ|{\"wiki\":\"日産・フェアレディZ\",\"name\":\"フェアレディZ\"}": {
   "wiki": "日産・フェアレディZ",
@@ -3710,7 +3710,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "スバル|プレオ|{}": {
   "wiki": "スバル・プレオ",
@@ -3743,7 +3743,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "レクサス|RX500H|{}": {
   "wiki": "レクサス・RX",
@@ -3792,7 +3792,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "トヨタ|JPN TAXI|{\"wiki\":\"トヨタ・ジャパンタクシー\"}": {
   "wiki": "トヨタ・ジャパンタクシー",
@@ -3814,7 +3814,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "マツダ|CX-3|{}": {
   "wiki": "マツダ・CX-3",
@@ -3836,7 +3836,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "マツダ|スクラムトラック|{}": {
   "wiki": "マツダ・スクラム",
@@ -3880,7 +3880,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.079Z"
  },
  "三菱|eKクロス EV|{}": {
   "wiki": "三菱・eKクロス",
@@ -3897,7 +3897,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.079Z"
  },
  "レクサス|LM500H|{\"name\":\"LM\"}": {
   "wiki": "レクサス・LM",
@@ -3935,7 +3935,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.079Z"
  },
  "トヨタ|コペン|{}": {
   "wiki": "ダイハツ・コペン",
@@ -3968,7 +3968,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.079Z"
  },
  "マツダ|スクラムワゴン|{}": {
   "wiki": "マツダ・スクラム",
@@ -4056,7 +4056,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.079Z"
  },
  "SUBARU|レックス|{}": {
   "wiki": "スバル・レックス",
@@ -4100,7 +4100,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.079Z"
  },
  "SUBARU|WRX|{}": {
   "wiki": "スバル・WRX",
@@ -4128,7 +4128,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.079Z"
  },
  "ホンダ|CR-V|{}": {
   "wiki": "ホンダ・CR-V",
@@ -4167,7 +4167,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.079Z"
  },
  "三菱|タウンボックス|{}": {
   "wiki": "三菱・タウンボックス",
@@ -4216,7 +4216,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.079Z"
  },
  "ホンダ|アクティトラック|{}": {
   "wiki": "ホンダ・アクティ",
@@ -4260,7 +4260,7 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.079Z"
  },
  "スバル|R1|{}": {
   "wiki": "スバル・R1",
@@ -4277,14 +4277,14 @@
     "rear": null
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.079Z"
  },
  "ホンダ|バモス|{}": {
   "wiki": "ホンダ・バモス",
   "gens": [
    {
-    "label": "2代目 HM1/2型(1999年6月-2018年5月)",
-    "period": "1999年6月-2018年5月",
+    "label": "2代目 HM1/2型(1999年 - 2018年)",
+    "period": "1999年6月 - 2018年5月",
     "front": {
      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Honda_Vamos_1.jpg/960px-Honda_Vamos_1.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "page": "https://commons.wikimedia.org/wiki/File:Honda_Vamos_1.jpg",
@@ -4294,7 +4294,7 @@
     "rear": null
    },
    {
-    "label": "初代 TN360型(1970-1973年)",
+    "label": "初代 TN360型(1970年 - 1973年)",
     "period": "1970年11月 - 1973年3月",
     "front": {
      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Vamos_Honda_TN360.jpg/960px-Vamos_Honda_TN360.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4310,7 +4310,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.079Z"
  },
  "ホンダ|S660|{}": {
   "wiki": "ホンダ・S660",
@@ -4332,7 +4332,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.079Z"
  },
  "ホンダ|N-VAN|{\"since\":\"2018-07\"}": {
   "wiki": "ホンダ・N-VAN",
@@ -4354,7 +4354,7 @@
     }
    }
   ],
-  "fetchedAt": "2026-11-20T11:14:39.795Z"
+  "fetchedAt": "2026-12-20T09:12:39.078Z"
  },
  "SUBARU|トレイルシーカー|{}": {
   "wiki": "スバル・トレイルシーカー",
